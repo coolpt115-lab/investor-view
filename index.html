@@ -1,0 +1,418 @@
+<!DOCTYPE html>
+<html lang="ko" class="dark">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>투자 대가 5인 최신 시장 뷰 | Macro Intelligence</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Pretendard:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;600&display=swap" rel="stylesheet">
+  <style>
+    body {
+      font-family: 'Pretendard', -apple-system, BlinkMacSystemFont, system-ui, sans-serif;
+      background-color: #090d16;
+      color: #e2e8f0;
+    }
+    .font-mono-num {
+      font-family: 'JetBrains Mono', monospace;
+    }
+    .glass-card {
+      background: linear-gradient(145deg, rgba(17, 24, 39, 0.92), rgba(15, 23, 42, 0.85));
+      border: 1px solid rgba(51, 65, 85, 0.65);
+      transition: transform 0.2s ease, border-color 0.2s ease, box-shadow 0.2s ease;
+    }
+    .glass-card:hover {
+      border-color: rgba(96, 165, 250, 0.45);
+      box-shadow: 0 12px 30px -10px rgba(0, 0, 0, 0.6);
+    }
+  </style>
+</head>
+<body class="min-h-screen antialiased selection:bg-blue-500/30 selection:text-blue-200">
+  <!-- Top Bar -->
+  <header class="sticky top-0 z-30 border-b border-slate-800/80 bg-[#090d16]/90 backdrop-blur-md">
+    <div class="max-w-6xl mx-auto px-4 sm:px-6 py-4 flex flex-col sm:flex-row sm:items-center sm:justify-between gap-3">
+      <div>
+        <div class="flex items-center gap-2.5">
+          <span class="inline-flex h-2.5 w-2.5 rounded-full bg-emerald-400 animate-pulse"></span>
+          <span class="text-xs font-semibold tracking-wider uppercase text-blue-400">Global Macro & Guru Tracker</span>
+        </div>
+        <h1 class="text-xl sm:text-2xl font-extrabold text-white tracking-tight mt-0.5">
+          투자 대가 5인 최신 시장 뷰
+        </h1>
+      </div>
+
+      <div class="flex flex-wrap items-center gap-2.5">
+        <div class="px-3 py-1.5 rounded-lg bg-slate-900 border border-slate-800 text-xs text-slate-300 flex items-center gap-2">
+          <svg class="w-3.5 h-3.5 text-emerald-400" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 8v4l3 3m6-3a9 9 0 11-18 0 9 9 0 0118 0z"/>
+          </svg>
+          <span id="last-updated">데이터 불러오는 중...</span>
+        </div>
+        <button onclick="loadDashboardData(true)" title="데이터 새로고침" class="px-3 py-1.5 rounded-lg bg-slate-800 hover:bg-slate-700 border border-slate-700 text-xs font-medium text-slate-200 transition flex items-center gap-1.5">
+          <svg id="refresh-icon" class="w-3.5 h-3.5" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 4v5h.582m15.356 2A8.001 8.001 0 004.582 9m0 0H9m11 11v-5h-.581m0 0a8.003 8.003 0 01-15.357-2m15.357 2H15"/>
+          </svg>
+          새로고침
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main class="max-w-6xl mx-auto px-4 sm:px-6 py-6 space-y-6">
+    <!-- Sentiment Overview Banner -->
+    <section class="rounded-2xl bg-slate-900/80 border border-slate-800 p-4 sm:p-5">
+      <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-2 mb-3">
+        <h2 class="text-sm font-bold text-slate-200">5인 시장 센티먼트 요약</h2>
+        <div id="sentiment-counts" class="flex flex-wrap items-center gap-3 text-xs font-medium"></div>
+      </div>
+      <div class="w-full h-3 rounded-full bg-slate-800 overflow-hidden flex" id="sentiment-bar"></div>
+    </section>
+
+    <!-- Controls: Filter, Sort, Search -->
+    <section class="flex flex-col md:flex-row md:items-center justify-between gap-3">
+      <div class="flex flex-wrap items-center gap-1.5" id="filter-tabs">
+        <button data-filter="all" class="filter-btn active px-3.5 py-1.5 rounded-lg text-xs font-semibold bg-blue-600 text-white transition">전체 (5)</button>
+        <button data-filter="bearish" class="filter-btn px-3.5 py-1.5 rounded-lg text-xs font-semibold bg-slate-900 text-slate-300 border border-slate-800 hover:border-slate-700 transition">약세·경고</button>
+        <button data-filter="neutral" class="filter-btn px-3.5 py-1.5 rounded-lg text-xs font-semibold bg-slate-900 text-slate-300 border border-slate-800 hover:border-slate-700 transition">중립·방어</button>
+        <button data-filter="bullish" class="filter-btn px-3.5 py-1.5 rounded-lg text-xs font-semibold bg-slate-900 text-slate-300 border border-slate-800 hover:border-slate-700 transition">선별적 강세</button>
+      </div>
+
+      <div class="flex flex-wrap items-center gap-2">
+        <div class="inline-flex rounded-lg bg-slate-900 border border-slate-800 p-0.5 text-xs">
+          <button id="sort-rank" onclick="setSort('rank')" class="px-3 py-1 rounded-md font-semibold bg-slate-800 text-white transition">순위순</button>
+          <button id="sort-date" onclick="setSort('date')" class="px-3 py-1 rounded-md font-semibold text-slate-400 hover:text-slate-200 transition">최신 발언순</button>
+        </div>
+
+        <div class="relative flex-1 sm:w-60">
+          <input
+            id="search-input"
+            type="text"
+            placeholder="대가 이름, 키워드 검색..."
+            oninput="renderCards()"
+            class="w-full pl-8 pr-3 py-1.5 rounded-lg bg-slate-900 border border-slate-800 text-xs text-slate-200 placeholder-slate-500 focus:outline-none focus:border-blue-500"
+          />
+          <svg class="w-3.5 h-3.5 text-slate-500 absolute left-2.5 top-2" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M21 21l-6-6m2-5a7 7 0 11-14 0 7 7 0 0114 0z"/>
+          </svg>
+        </div>
+      </div>
+    </section>
+
+    <!-- Cards Container -->
+    <section id="cards-grid" class="grid grid-cols-1 gap-4">
+      <div class="text-center py-16 text-slate-400 text-sm">데이터를 불러오는 중입니다...</div>
+    </section>
+
+    <!-- Footer Disclaimer -->
+    <footer class="pt-4 pb-10 border-t border-slate-800/70 text-xs text-slate-500 flex flex-col sm:flex-row justify-between gap-2">
+      <p>※ 본 대시보드는 공개된 인터뷰, 투자자 메모, 공시(13F 등)를 자동 수집·요약한 정보 제공용 페이지이며, 특정 종목의 매수·매도 권유가 아닙니다.</p>
+      <p class="font-mono-num">Auto-updated via GitHub Actions</p>
+    </footer>
+  </main>
+
+  <!-- Checkpoint Modal -->
+  <div id="detail-modal" class="fixed inset-0 z-50 hidden items-center justify-center bg-black/75 backdrop-blur-sm p-4">
+    <div class="bg-slate-900 border border-slate-700 rounded-2xl max-w-lg w-full p-6 shadow-2xl space-y-4">
+      <div class="flex items-start justify-between gap-3">
+        <div>
+          <span id="modal-strength" class="text-xs font-semibold text-blue-400"></span>
+          <h3 id="modal-title" class="text-lg font-bold text-white mt-0.5"></h3>
+        </div>
+        <button onclick="closeModal()" class="text-slate-400 hover:text-white p-1">✕</button>
+      </div>
+      <div id="modal-body" class="space-y-3 text-sm text-slate-300 leading-relaxed"></div>
+      <div class="pt-2 flex justify-end">
+        <button onclick="closeModal()" class="px-4 py-2 rounded-lg bg-blue-600 hover:bg-blue-500 text-xs font-semibold text-white">닫기</button>
+      </div>
+    </div>
+  </div>
+
+  <script>
+    let investorsData = [];
+    let currentFilter = 'all';
+    let currentSort = 'rank';
+
+    const STANCE_STYLES = {
+      bearish: {
+        badge: 'bg-rose-500/15 text-rose-300 border-rose-500/30',
+        dot: 'bg-rose-400',
+        bar: 'bg-rose-500'
+      },
+      neutral: {
+        badge: 'bg-amber-500/15 text-amber-300 border-amber-500/30',
+        dot: 'bg-amber-400',
+        bar: 'bg-amber-400'
+      },
+      bullish: {
+        badge: 'bg-emerald-500/15 text-emerald-300 border-emerald-500/30',
+        dot: 'bg-emerald-400',
+        bar: 'bg-emerald-500'
+      }
+    };
+
+    function calculateDaysAgo(dateStr) {
+      if (!dateStr) return '';
+      const target = new Date(dateStr + 'T00:00:00');
+      if (isNaN(target.getTime())) return '';
+      const now = new Date();
+      const diffDays = Math.max(0, Math.floor((now - target) / (1000 * 60 * 60 * 24)));
+      if (diffDays === 0) return '오늘';
+      if (diffDays === 1) return '1일 전';
+      if (diffDays < 14) return `${diffDays}일 전`;
+      if (diffDays < 60) return `${Math.floor(diffDays / 7)}주 전`;
+      return `${Math.floor(diffDays / 30)}개월 전`;
+    }
+
+    function formatDisplayDate(dateStr) {
+      if (!dateStr) return '일자 미상';
+      return dateStr.replace(/-/g, '.');
+    }
+
+    async function loadDashboardData(manual = false) {
+      const icon = document.getElementById('refresh-icon');
+      if (manual && icon) icon.classList.add('animate-spin');
+
+      try {
+        const res = await fetch(`./data.json?t=${Date.now()}`);
+        if (!res.ok) throw new Error(`HTTP ${res.status}`);
+        const payload = await res.json();
+
+        investorsData = (payload.investors || []).map(item => ({
+          ...item,
+          daysAgo: calculateDaysAgo(item.quoteDate)
+        }));
+
+        const updatedEl = document.getElementById('last-updated');
+        if (updatedEl) {
+          updatedEl.textContent = payload.lastUpdated
+            ? `자동 갱신: ${payload.lastUpdated}`
+            : '최신 데이터 로드 완료';
+        }
+
+        updateSentimentSummary();
+        renderCards();
+      } catch (err) {
+        console.error(err);
+        document.getElementById('cards-grid').innerHTML = `
+          <div class="rounded-2xl bg-rose-950/30 border border-rose-800/60 p-6 text-center text-sm text-rose-200">
+            <p class="font-semibold mb-1">data.json 파일을 불러오지 못했습니다.</p>
+            <p class="text-xs text-rose-300/80">저장소 루트에 index.html과 data.json이 함께 있는지 확인해 주세요.</p>
+          </div>
+        `;
+      } finally {
+        if (manual && icon) setTimeout(() => icon.classList.remove('animate-spin'), 400);
+      }
+    }
+
+    function updateSentimentSummary() {
+      const total = investorsData.length || 1;
+      const bearish = investorsData.filter(i => i.stance === 'bearish').length;
+      const neutral = investorsData.filter(i => i.stance === 'neutral').length;
+      const bullish = investorsData.filter(i => i.stance === 'bullish').length;
+
+      document.getElementById('sentiment-counts').innerHTML = `
+        <span class="flex items-center gap-1.5 text-rose-300"><i class="w-2 h-2 rounded-full bg-rose-400"></i>약세·경고 ${bearish}명</span>
+        <span class="flex items-center gap-1.5 text-amber-300"><i class="w-2 h-2 rounded-full bg-amber-400"></i>중립·방어 ${neutral}명</span>
+        <span class="flex items-center gap-1.5 text-emerald-300"><i class="w-2 h-2 rounded-full bg-emerald-400"></i>선별적 강세 ${bullish}명</span>
+      `;
+
+      document.getElementById('sentiment-bar').innerHTML = `
+        <div style="width: ${(bearish / total) * 100}%" class="bg-rose-500 transition-all duration-500"></div>
+        <div style="width: ${(neutral / total) * 100}%" class="bg-amber-400 transition-all duration-500"></div>
+        <div style="width: ${(bullish / total) * 100}%" class="bg-emerald-500 transition-all duration-500"></div>
+      `;
+    }
+
+    function setSort(mode) {
+      currentSort = mode;
+      const rankBtn = document.getElementById('sort-rank');
+      const dateBtn = document.getElementById('sort-date');
+      if (mode === 'rank') {
+        rankBtn.className = 'px-3 py-1 rounded-md font-semibold bg-slate-800 text-white transition';
+        dateBtn.className = 'px-3 py-1 rounded-md font-semibold text-slate-400 hover:text-slate-200 transition';
+      } else {
+        dateBtn.className = 'px-3 py-1 rounded-md font-semibold bg-slate-800 text-white transition';
+        rankBtn.className = 'px-3 py-1 rounded-md font-semibold text-slate-400 hover:text-slate-200 transition';
+      }
+      renderCards();
+    }
+
+    document.querySelectorAll('.filter-btn').forEach(btn => {
+      btn.addEventListener('click', () => {
+        document.querySelectorAll('.filter-btn').forEach(b => {
+          b.className = 'filter-btn px-3.5 py-1.5 rounded-lg text-xs font-semibold bg-slate-900 text-slate-300 border border-slate-800 hover:border-slate-700 transition';
+        });
+        btn.className = 'filter-btn active px-3.5 py-1.5 rounded-lg text-xs font-semibold bg-blue-600 text-white transition';
+        currentFilter = btn.dataset.filter;
+        renderCards();
+      });
+    });
+
+    function togglePrev(id) {
+      const el = document.getElementById(`prev-${id}`);
+      const arrow = document.getElementById(`arrow-${id}`);
+      if (!el) return;
+      el.classList.toggle('hidden');
+      if (arrow) arrow.classList.toggle('rotate-180');
+    }
+
+    function openCheckpointModal(id) {
+      const inv = investorsData.find(i => i.id === id);
+      if (!inv) return;
+
+      document.getElementById('modal-strength').textContent = `${inv.rank}위 · ${inv.strength}`;
+      document.getElementById('modal-title').textContent = `${inv.nameKo} (${inv.nameEn}) 핵심 체크포인트`;
+
+      const guideMap = {
+        bearish: '유동성 축소나 금리·부채 리스크가 부각되는 국면에서는 레버리지 비중을 줄이고, 현금성 자산이나 인플레이션 방어 자산의 비중을 점검하는 것이 핵심입니다.',
+        neutral: '밸류에이션 부담과 기회 요인이 공존하는 구간입니다. 지수 전체를 추격하기보다 확정 금리형 자산(단기 국채·우량 크레딧)으로 안전마진을 확보하면서 조정 시 분할 접근이 유효합니다.',
+        bullish: '중앙은행의 유동성 방향성과 실적 성장이 맞물리는 섹터에 집중하는 전략입니다. 다만 변동성 확대를 대비해 실적 가시성이 높은 핵심 우량주 위주로 압축해야 합니다.'
+      };
+
+      document.getElementById('modal-body').innerHTML = `
+        <div class="p-3.5 rounded-xl bg-slate-950 border border-slate-800">
+          <div class="text-xs text-slate-400 mb-1">최신 발언 (${formatDisplayDate(inv.quoteDate)} · ${inv.source})</div>
+          <p class="text-slate-100 font-medium">"${inv.latestQuote}"</p>
+        </div>
+        <div>
+          <h4 class="text-xs font-bold uppercase tracking-wider text-blue-400 mb-1">개인 투자자 적용 포인트</h4>
+          <p class="text-slate-300">${guideMap[inv.stance] || ''}</p>
+        </div>
+        <div class="flex flex-wrap gap-1.5 pt-1">
+          ${(inv.keywords || []).map(k => `<span class="px-2.5 py-1 rounded-md bg-slate-800 text-xs text-slate-300">#${k}</span>`).join('')}
+        </div>
+      `;
+
+      const modal = document.getElementById('detail-modal');
+      modal.classList.remove('hidden');
+      modal.classList.add('flex');
+    }
+
+    function closeModal() {
+      const modal = document.getElementById('detail-modal');
+      modal.classList.add('hidden');
+      modal.classList.remove('flex');
+    }
+
+    function renderCards() {
+      const query = (document.getElementById('search-input').value || '').trim().toLowerCase();
+      let list = [...investorsData];
+
+      if (currentFilter !== 'all') {
+        list = list.filter(item => item.stance === currentFilter);
+      }
+
+      if (query) {
+        list = list.filter(item =>
+          item.nameKo.toLowerCase().includes(query) ||
+          item.nameEn.toLowerCase().includes(query) ||
+          item.firm.toLowerCase().includes(query) ||
+          item.strength.toLowerCase().includes(query) ||
+          item.latestQuote.toLowerCase().includes(query) ||
+          (item.keywords || []).some(k => k.toLowerCase().includes(query))
+        );
+      }
+
+      if (currentSort === 'date') {
+        list.sort((a, b) => (b.quoteDate || '').localeCompare(a.quoteDate || ''));
+      } else {
+        list.sort((a, b) => a.rank - b.rank);
+      }
+
+      const grid = document.getElementById('cards-grid');
+      if (!list.length) {
+        grid.innerHTML = `<div class="text-center py-12 text-slate-500 text-sm">조건에 일치하는 결과가 없습니다.</div>`;
+        return;
+      }
+
+      grid.innerHTML = list.map(inv => {
+        const style = STANCE_STYLES[inv.stance] || STANCE_STYLES.neutral;
+        const krNewsUrl = `https://news.google.com/search?q=${encodeURIComponent(inv.nameKo + ' 시장 전망')}&hl=ko&gl=KR&ceid=KR:ko`;
+        const enNewsUrl = `https://news.google.com/search?q=${encodeURIComponent(inv.nameEn + ' market outlook')}&hl=en-US&gl=US&ceid=US:en`;
+
+        return `
+          <article class="glass-card rounded-2xl p-5 sm:p-6">
+            <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-3 pb-4 border-b border-slate-800/80">
+              <div class="flex items-center gap-3.5">
+                <div class="w-10 h-10 rounded-xl bg-blue-500/10 border border-blue-500/30 flex items-center justify-center font-mono-num font-bold text-blue-400 text-sm shrink-0">
+                  ${inv.rank}위
+                </div>
+                <div>
+                  <div class="flex flex-wrap items-center gap-2">
+                    <h3 class="text-lg font-bold text-white">${inv.nameKo}</h3>
+                    <span class="text-xs text-slate-400 font-medium">${inv.nameEn}</span>
+                  </div>
+                  <div class="flex flex-wrap items-center gap-2 mt-0.5 text-xs text-slate-400">
+                    <span>${inv.firm}</span>
+                    <span>•</span>
+                    <span class="text-blue-300 font-medium">${inv.strength}</span>
+                  </div>
+                </div>
+              </div>
+
+              <div class="flex items-center gap-2 self-start sm:self-center">
+                <span class="inline-flex items-center gap-1.5 px-3 py-1 rounded-full border text-xs font-semibold ${style.badge}">
+                  <span class="w-1.5 h-1.5 rounded-full ${style.dot}"></span>
+                  ${inv.stanceLabel}
+                </span>
+              </div>
+            </div>
+
+            <!-- Date & Source Bar -->
+            <div class="mt-4 flex flex-wrap items-center gap-2 text-xs">
+              <span class="inline-flex items-center gap-1.5 px-2.5 py-1 rounded-md bg-slate-800/90 border border-slate-700/80 text-slate-200 font-mono-num font-semibold">
+                📅 발언일 ${formatDisplayDate(inv.quoteDate)}
+              </span>
+              ${inv.daysAgo ? `<span class="px-2 py-0.5 rounded-md bg-blue-500/15 text-blue-300 font-semibold">${inv.daysAgo}</span>` : ''}
+              <span class="text-slate-400">출처: <strong class="text-slate-300 font-medium">${inv.source || '공개 인터뷰'}</strong></span>
+              ${inv.sourceUrl ? `<a href="${inv.sourceUrl}" target="_blank" rel="noopener noreferrer" class="text-blue-400 hover:underline ml-1">원문 링크 ↗</a>` : ''}
+            </div>
+
+            <!-- Main Quote -->
+            <blockquote class="mt-3 p-4 rounded-xl bg-slate-950/70 border-l-4 border-blue-500 text-slate-100 text-sm sm:text-[15px] leading-relaxed font-medium">
+              "${inv.latestQuote}"
+            </blockquote>
+
+            <!-- Previous Quote Accordion -->
+            ${inv.previousQuote && inv.previousQuote.text ? `
+              <div class="mt-3">
+                <button onclick="togglePrev('${inv.id}')" class="text-xs text-slate-400 hover:text-slate-200 flex items-center gap-1.5 transition">
+                  <svg id="arrow-${inv.id}" class="w-3.5 h-3.5 transition-transform" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7"/>
+                  </svg>
+                  직전 발언 비교 (${formatDisplayDate(inv.previousQuote.date)})
+                </button>
+                <div id="prev-${inv.id}" class="hidden mt-2 p-3 rounded-lg bg-slate-900/90 border border-slate-800 text-xs text-slate-400 space-y-1">
+                  <div class="font-mono-num text-slate-500">${formatDisplayDate(inv.previousQuote.date)} · ${inv.previousQuote.source || ''}</div>
+                  <p class="text-slate-300">"${inv.previousQuote.text}"</p>
+                </div>
+              </div>
+            ` : ''}
+
+            <!-- Footer Keywords & Quick Search Links -->
+            <div class="mt-4 pt-3 border-t border-slate-800/60 flex flex-col sm:flex-row sm:items-center justify-between gap-3">
+              <div class="flex flex-wrap items-center gap-1.5">
+                ${(inv.keywords || []).map(k => `<span class="px-2.5 py-0.5 rounded-md bg-slate-800/80 text-xs text-slate-300">#${k}</span>`).join('')}
+              </div>
+
+              <div class="flex flex-wrap items-center gap-2">
+                <a href="${krNewsUrl}" target="_blank" rel="noopener noreferrer" class="px-2.5 py-1.5 rounded-lg bg-slate-800 hover:bg-slate-700 text-xs text-slate-200 transition">
+                  구글 뉴스(KR) ↗
+                </a>
+                <a href="${enNewsUrl}" target="_blank" rel="noopener noreferrer" class="px-2.5 py-1.5 rounded-lg bg-slate-800 hover:bg-slate-700 text-xs text-slate-200 transition">
+                  Google News(EN) ↗
+                </a>
+                <button onclick="openCheckpointModal('${inv.id}')" class="px-3 py-1.5 rounded-lg bg-blue-600/20 hover:bg-blue-600/30 border border-blue-500/40 text-xs font-semibold text-blue-300 transition">
+                  체크포인트 보기
+                </button>
+              </div>
+            </div>
+          </article>
+        `;
+      }).join('');
+    }
+
+    document.addEventListener('DOMContentLoaded', () => loadDashboardData(false));
+  </script>
+</body>
+</html>

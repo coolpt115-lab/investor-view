@@ -1,0 +1,125 @@
+{
+  "lastUpdated": "2026-11-30 07:00 KST",
+  "investors": [
+    {
+      "rank": 1,
+      "id": "druckenmiller",
+      "nameKo": "스탠리 드러켄밀러",
+      "nameEn": "Stanley Druckenmiller",
+      "firm": "Duquesne Family Office",
+      "strength": "유동성·금리·거시 전환",
+      "stance": "bearish",
+      "stanceLabel": "약세·경고",
+      "latestQuote": "장기 국채 금리 압력과 재정 적자 확대가 지속되는 구간에서는 밸류에이션 부담이 큰 대형 기술주보다 유동성 민감 자산의 리스크 관리가 우선이다.",
+      "quoteDate": "2026-11-21",
+      "source": "CNBC / 매크로 컨퍼런스 인터뷰",
+      "sourceUrl": "",
+      "keywords": [
+        "국채금리",
+        "재정적자",
+        "유동성 경계"
+      ],
+      "previousQuote": {
+        "text": "AI 인프라 투자는 장기 메가트렌드이지만, 단기 기대감이 과도하게 반영된 종목은 비중을 축소하고 현금 여력을 확보해야 한다.",
+        "date": "2026-10-18",
+        "source": "투자자 대담"
+      }
+    },
+    {
+      "rank": 2,
+      "id": "marks",
+      "nameKo": "하워드 막스",
+      "nameEn": "Howard Marks",
+      "firm": "Oaktree Capital",
+      "strength": "시장 사이클(과열·공포)",
+      "stance": "neutral",
+      "stanceLabel": "중립·방어",
+      "latestQuote": "현재 시장은 극단적 공포보다는 낙관론과 높은 기대치가 가격에 선반영된 사이클 후반부에 가깝다. 공격적 추격보다 방어적 크레딧과 선별 투자가 유리하다.",
+      "quoteDate": "2026-11-18",
+      "source": "Oaktree 투자자 메모",
+      "sourceUrl": "https://www.oaktreecapital.com/insights",
+      "keywords": [
+        "시장 사이클",
+        "크레딧",
+        "방어적 포지션"
+      ],
+      "previousQuote": {
+        "text": "고금리 환경이 고착화되면서 과거 초저금리 시대의 레버리지 전략은 더 이상 통하지 않으며, 확정 수익형 채권의 매력이 높아졌다.",
+        "date": "2026-10-09",
+        "source": "Oaktree 메모"
+      }
+    },
+    {
+      "rank": 3,
+      "id": "ptj",
+      "nameKo": "폴 튜더 존스",
+      "nameEn": "Paul Tudor Jones",
+      "firm": "Tudor Investment",
+      "strength": "거시 추세 전환",
+      "stance": "bearish",
+      "stanceLabel": "약세·경고",
+      "latestQuote": "주요국의 부채 경로와 인플레이션 재점화 가능성을 감안할 때 명목 현금 보유는 불리하며, 원자재·금·비트코인 등 인플레이션 헤지 자산 배분이 필수적이다.",
+      "quoteDate": "2026-11-14",
+      "source": "CNBC Squawk Box 인터뷰",
+      "sourceUrl": "",
+      "keywords": [
+        "인플레이션 헤지",
+        "재정 부채",
+        "금·원자재"
+      ],
+      "previousQuote": {
+        "text": "거시 추세가 전환되는 변곡점에서는 손절 기준을 엄격히 지키면서 통화 가치 하락에 대비한 실물·대체 자산을 병행해야 한다.",
+        "date": "2026-10-22",
+        "source": "글로벌 매크로 포럼"
+      }
+    },
+    {
+      "rank": 4,
+      "id": "tepper",
+      "nameKo": "데이비드 테퍼",
+      "nameEn": "David Tepper",
+      "firm": "Appaloosa Management",
+      "strength": "연준(Fed) 정책·바닥 포착",
+      "stance": "bullish",
+      "stanceLabel": "선별적 강세",
+      "latestQuote": "연준의 완화 기조와 글로벌 유동성 공급이 유지되는 한, 실적이 뒷받침되는 AI 핵심 밸류체인과 저평가된 아시아 대형주에서 선별적 상승 여력이 남아 있다.",
+      "quoteDate": "2026-11-15",
+      "source": "SEC 13F 공시 및 시장 코멘트",
+      "sourceUrl": "",
+      "keywords": [
+        "연준 정책",
+        "AI 밸류체인",
+        "선별 매수"
+      ],
+      "previousQuote": {
+        "text": "중앙은행의 유동성 정책 방향에 맞서지 말아야 하며, 밸류에이션 매력이 극대화된 시장에는 과감하게 비중을 싣는다.",
+        "date": "2026-09-26",
+        "source": "CNBC 인터뷰"
+      }
+    },
+    {
+      "rank": 5,
+      "id": "buffett",
+      "nameKo": "워런 버핏",
+      "nameEn": "Warren Buffett",
+      "firm": "Berkshire Hathaway",
+      "strength": "밸류에이션 고점·현금 지표",
+      "stance": "neutral",
+      "stanceLabel": "중립·방어",
+      "latestQuote": "기록적인 단기 미 국채(T-Bills) 및 현금성 자산 보유는 시장에 대한 비관이 아니라, 안전마진을 확보할 수 있는 매력적인 가격의 대형 우량주가 드물다는 신호다.",
+      "quoteDate": "2026-11-02",
+      "source": "Berkshire Hathaway 3분기 실적 보고서",
+      "sourceUrl": "https://www.berkshirehathaway.com/reports.html",
+      "keywords": [
+        "역대급 현금",
+        "안전마진",
+        "단기 국채"
+      ],
+      "previousQuote": {
+        "text": "우리는 시장 타이밍을 예측하지 않지만, 기대수익 대비 리스크가 불리할 때는 기꺼이 현금을 쥐고 다음 기회를 기다린다.",
+        "date": "2026-08-03",
+        "source": "2분기 실적 보고서"
+      }
+    }
+  ]
+}
