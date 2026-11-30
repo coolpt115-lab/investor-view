@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-11-30 17:32 KST",
+  "lastUpdated": "2026-12-01 (수동 확인)",
   "investors": [
     {
       "rank": 1,
@@ -8,22 +8,20 @@
       "nameEn": "Stanley Druckenmiller",
       "firm": "Duquesne Family Office",
       "strength": "유동성·금리·거시 전환",
-      "stance": "bearish",
-      "stanceLabel": "약세·경고",
-      "latestQuote": "장기 국채 금리 압력과 재정 적자 확대가 지속되는 구간에서는 밸류에이션 부담이 큰 대형 기술주보다 유동성 민감 자산의 리스크 관리가 우선이다.",
-      "quoteDate": "2026-11-21",
-      "source": "CNBC / 매크로 컨퍼런스 인터뷰",
-      "sourceUrl": "",
+      "stance": "neutral",
+      "stanceLabel": "중립·방어",
+      "latestQuote": "오스틴 TomorrowX 서밋에서 주식은 롱도 숏도 아닌 '휴식' 상태이며 자본 보전을 우선한다고 밝혔다. 구리는 공매도 중이다.",
+      "quoteDate": "2026-11-17",
+      "source": "TomorrowX 서밋 발언 (24/7 Wall St. 보도)",
+      "sourceUrl": "https://247wallst.com/investing/2026/11/18/stan-druckenmiller-says-hes-taking-a-break-from-stocks/",
       "keywords": [
-        "국채금리",
-        "재정적자",
-        "유동성 경계"
+        "주식 휴식",
+        "자본 보전",
+        "구리 공매도"
       ],
-      "previousQuote": {
-        "text": "AI 인프라 투자는 장기 메가트렌드이지만, 단기 기대감이 과도하게 반영된 종목은 비중을 축소하고 현금 여력을 확보해야 한다.",
-        "date": "2026-10-18",
-        "source": "투자자 대담"
-      }
+      "previousQuote": null,
+      "fetchStatus": "ok",
+      "lastSuccess": "2026-12-01"
     },
     {
       "rank": 2,
@@ -34,20 +32,18 @@
       "strength": "시장 사이클(과열·공포)",
       "stance": "neutral",
       "stanceLabel": "중립·방어",
-      "latestQuote": "현재 시장은 극단적 공포보다는 낙관론과 높은 기대치가 가격에 선반영된 사이클 후반부에 가깝다. 공격적 추격보다 방어적 크레딧과 선별 투자가 유리하다.",
-      "quoteDate": "2026-11-18",
-      "source": "Oaktree 투자자 메모",
-      "sourceUrl": "https://www.oaktreecapital.com/insights",
+      "latestQuote": "AI의 승자와 수익성은 매우 불확실하지만 외면할 수는 없으며, 가격·분산·신용 위험에 유의해 선별적으로 접근해야 한다는 취지.",
+      "quoteDate": "2026-11-11",
+      "source": "Oaktree 메모 'A Layman Thinks About AI'",
+      "sourceUrl": "https://www.oaktreecapital.com/insights/memo/a-layman-thinks-about-ai",
       "keywords": [
-        "시장 사이클",
-        "크레딧",
-        "방어적 포지션"
+        "AI",
+        "선별 투자",
+        "신용 위험"
       ],
-      "previousQuote": {
-        "text": "고금리 환경이 고착화되면서 과거 초저금리 시대의 레버리지 전략은 더 이상 통하지 않으며, 확정 수익형 채권의 매력이 높아졌다.",
-        "date": "2026-10-09",
-        "source": "Oaktree 메모"
-      }
+      "previousQuote": null,
+      "fetchStatus": "ok",
+      "lastSuccess": "2026-12-01"
     },
     {
       "rank": 3,
@@ -58,20 +54,18 @@
       "strength": "거시 추세 전환",
       "stance": "bearish",
       "stanceLabel": "약세·경고",
-      "latestQuote": "주요국의 부채 경로와 인플레이션 재점화 가능성을 감안할 때 명목 현금 보유는 불리하며, 원자재·금·비트코인 등 인플레이션 헤지 자산 배분이 필수적이다.",
-      "quoteDate": "2026-11-14",
-      "source": "CNBC Squawk Box 인터뷰",
-      "sourceUrl": "",
+      "latestQuote": "연말까지는 랠리 여지가 있으나 2027년은 주식 수급 악화로 매우 어려운 해가 될 수 있다고 경고했다. 유가에는 강세 의견.",
+      "quoteDate": "2026-10-13",
+      "source": "CNBC 인터뷰 (Livewire 보도)",
+      "sourceUrl": "https://www.livewiremarkets.com/wires/billionaire-investor-paul-tudor-jones-warns-2027-could-be-brutal-for-stocks",
       "keywords": [
-        "인플레이션 헤지",
-        "재정 부채",
-        "금·원자재"
+        "2027 경고",
+        "주식 수급",
+        "유가 강세"
       ],
-      "previousQuote": {
-        "text": "거시 추세가 전환되는 변곡점에서는 손절 기준을 엄격히 지키면서 통화 가치 하락에 대비한 실물·대체 자산을 병행해야 한다.",
-        "date": "2026-10-22",
-        "source": "글로벌 매크로 포럼"
-      }
+      "previousQuote": null,
+      "fetchStatus": "ok",
+      "lastSuccess": "2026-12-01"
     },
     {
       "rank": 4,
@@ -80,22 +74,20 @@
       "nameEn": "David Tepper",
       "firm": "Appaloosa Management",
       "strength": "연준(Fed) 정책·바닥 포착",
-      "stance": "bullish",
-      "stanceLabel": "선별적 강세",
-      "latestQuote": "연준의 완화 기조와 글로벌 유동성 공급이 유지되는 한, 실적이 뒷받침되는 AI 핵심 밸류체인과 저평가된 아시아 대형주에서 선별적 상승 여력이 남아 있다.",
-      "quoteDate": "2026-11-15",
-      "source": "SEC 13F 공시 및 시장 코멘트",
-      "sourceUrl": "",
+      "stance": "unknown",
+      "stanceLabel": "판단 보류",
+      "latestQuote": "3분기 13F(9/30 기준): 마이크론 비중 확대와 오라클 신규 편입, AMD·브로드컴 전량 매도, 알파벳 축소. 시장 전망 발언은 아니다.",
+      "quoteDate": "2026-11-16",
+      "source": "SEC 13F (24/7 Wall St. 보도)",
+      "sourceUrl": "https://247wallst.com/investing/2026/11/26/tepper-trims-alphabet-by-46-and-dumps-broadcom-amd-while-backing-micron-and-oracle/",
       "keywords": [
-        "연준 정책",
-        "AI 밸류체인",
-        "선별 매수"
+        "13F",
+        "마이크론",
+        "오라클"
       ],
-      "previousQuote": {
-        "text": "중앙은행의 유동성 정책 방향에 맞서지 말아야 하며, 밸류에이션 매력이 극대화된 시장에는 과감하게 비중을 싣는다.",
-        "date": "2026-09-26",
-        "source": "CNBC 인터뷰"
-      }
+      "previousQuote": null,
+      "fetchStatus": "ok",
+      "lastSuccess": "2026-12-01"
     },
     {
       "rank": 5,
@@ -104,22 +96,21 @@
       "nameEn": "Warren Buffett",
       "firm": "Berkshire Hathaway",
       "strength": "밸류에이션 고점·현금 지표",
-      "stance": "neutral",
-      "stanceLabel": "중립·방어",
-      "latestQuote": "기록적인 단기 미 국채(T-Bills) 및 현금성 자산 보유는 시장에 대한 비관이 아니라, 안전마진을 확보할 수 있는 매력적인 가격의 대형 우량주가 드물다는 신호다.",
-      "quoteDate": "2026-11-02",
-      "source": "Berkshire Hathaway 3분기 실적 보고서",
-      "sourceUrl": "https://www.berkshirehathaway.com/reports.html",
+      "stance": "unknown",
+      "stanceLabel": "판단 보류",
+      "latestQuote": "버크셔 3분기 실적(버핏 발언 아님, CEO는 그레그 에이블): 자사주 약 96억 달러 매입, 현금 보유액 약 3,774억 달러(철도·유틸리티 현금과 T-bill 미지급금 제외 시 약 3,523억 달러).",
+      "quoteDate": "2026-11-07",
+      "source": "버크셔 3분기 실적 (CNBC 보도)",
+      "sourceUrl": "https://www.cnbc.com/2026/11/07/berkshire-hathaway-q3-2026-earnings-buybacks.html",
       "keywords": [
-        "역대급 현금",
-        "안전마진",
-        "단기 국채"
+        "3분기 실적",
+        "자사주 매입",
+        "현금"
       ],
-      "previousQuote": {
-        "text": "우리는 시장 타이밍을 예측하지 않지만, 기대수익 대비 리스크가 불리할 때는 기꺼이 현금을 쥐고 다음 기회를 기다린다.",
-        "date": "2026-08-03",
-        "source": "2분기 실적 보고서"
-      }
+      "previousQuote": null,
+      "fetchStatus": "ok",
+      "lastSuccess": "2026-12-01"
     }
-  ]
+  ],
+  "lastChecked": "2026-12-01"
 }
