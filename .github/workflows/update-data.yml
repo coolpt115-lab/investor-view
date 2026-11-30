@@ -29,6 +29,7 @@ jobs:
         run: python scripts/update_views.py
 
       - name: 변경 사항이 있을 때만 커밋 & 푸시
+        if: ${{ !cancelled() }}
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "github-actions[bot]@users.noreply.github.com"
