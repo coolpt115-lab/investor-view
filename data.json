@@ -1,6 +1,6 @@
 {
   "lastUpdated": "2026-12-01 (수동 확인)",
-  "lastChecked": "2026-12-01 11:36 KST",
+  "lastChecked": "2026-12-01 12:23 KST",
   "investors": [
     {
       "rank": 1,
@@ -21,7 +21,7 @@
         "구리 공매도"
       ],
       "previousQuote": null,
-      "fetchStatus": "failed",
+      "fetchStatus": "ok",
       "lastSuccess": "2026-12-01"
     },
     {
@@ -65,7 +65,7 @@
         "유가 강세"
       ],
       "previousQuote": null,
-      "fetchStatus": "failed",
+      "fetchStatus": "ok",
       "lastSuccess": "2026-12-01"
     },
     {
