@@ -1,6 +1,9 @@
-name: Investor Views Update (manual)
+name: Investor Views Update
 
 on:
+  schedule:
+    # 매일 07:13, 19:13 (한국 시간). 한쪽이 실패해도 다음 실행에서 다시 시도한다
+    - cron: "13 22,10 * * *"
   workflow_dispatch:
 
 concurrency:
@@ -15,6 +18,9 @@ jobs:
     steps:
       - name: 저장소 체크아웃
         uses: actions/checkout@v4
+        with:
+          # 대기하던 실행도 앞선 실행이 커밋한 최신 상태에서 시작한다
+          ref: ${{ github.ref_name }}
 
       - name: Python 설정
         uses: actions/setup-python@v5
