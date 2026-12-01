@@ -1,6 +1,6 @@
 {
   "lastUpdated": "2026-12-01 (수동 확인)",
-  "lastChecked": "2026-12-01 11:05 KST",
+  "lastChecked": "2026-12-01 11:36 KST",
   "investors": [
     {
       "rank": 1,
@@ -43,7 +43,7 @@
         "신용 위험"
       ],
       "previousQuote": null,
-      "fetchStatus": "failed",
+      "fetchStatus": "ok",
       "lastSuccess": "2026-12-01"
     },
     {
