@@ -13,10 +13,12 @@ from google.genai import types
 KST = timezone(timedelta(hours=9))
 DATA_PATH = Path("data.json")
 GDELT_URL = "https://api.gdeltproject.org/api/v2/doc/doc"
-GDELT_WAITS = (6, 30, 60, 90)   # GDELT 요청 전 대기(초). 요청 제한(429)이 나면 점점 길게 기다린다
+GDELT_WAITS = (6, 30, 60, 120, 180)   # GDELT 요청 전 대기(초). 요청 제한(429)이 나면 점점 길게 기다린다
 GEMINI_RETRY_WAITS = (30, 60)   # Gemini 서버 혼잡(503) 때 재시도 전 대기(초)
 GEMINI_WAIT = 15    # 무료 등급의 분당 요청 한도를 넘지 않기 위한 간격(초)
 MODEL = os.environ.get("GEMINI_MODEL") or "gemini-3.8-flash"
+# 잠깐 지나면 풀리는 외부 서비스 오류(요청 제한, 서버 혼잡, 시간 초과)
+TEMPORARY_ERROR = re.compile(r"\b(429|502|503|504)\b|timed out")
 
 STANCE_LABELS = {
     "bearish": "약세·경고",
@@ -26,12 +28,15 @@ STANCE_LABELS = {
 }
 
 INVESTORS = [
-    {"rank": 1, "id": "druckenmiller", "nameKo": "스탠리 드러켄밀러", "nameEn": "Stanley Druckenmiller", "firm": "Duquesne Family Office", "strength": "유동성·금리·거시 전환"},
-    {"rank": 2, "id": "marks", "nameKo": "하워드 막스", "nameEn": "Howard Marks", "firm": "Oaktree Capital", "strength": "시장 사이클(과열·공포)"},
-    {"rank": 3, "id": "ptj", "nameKo": "폴 튜더 존스", "nameEn": "Paul Tudor Jones", "firm": "Tudor Investment", "strength": "거시 추세 전환"},
-    {"rank": 4, "id": "tepper", "nameKo": "데이비드 테퍼", "nameEn": "David Tepper", "firm": "Appaloosa Management", "strength": "연준(Fed) 정책·바닥 포착"},
-    {"rank": 5, "id": "buffett", "nameKo": "워런 버핏", "nameEn": "Warren Buffett", "firm": "Berkshire Hathaway", "strength": "밸류에이션 고점·현금 지표"},
+    {"rank": 1, "id": "druckenmiller", "nameKo": "스탠리 드러켄밀러", "nameEn": "Stanley Druckenmiller", "firm": "Duquesne Family Office", "strength": "유동성·금리·거시 전환", "titleTerms": ("Druckenmiller", "Duquesne Family")},
+    {"rank": 2, "id": "marks", "nameKo": "하워드 막스", "nameEn": "Howard Marks", "firm": "Oaktree Capital", "strength": "시장 사이클(과열·공포)", "titleTerms": ("Howard Marks", "Oaktree")},
+    {"rank": 3, "id": "ptj", "nameKo": "폴 튜더 존스", "nameEn": "Paul Tudor Jones", "firm": "Tudor Investment", "strength": "거시 추세 전환", "titleTerms": ("Tudor Jones", "Tudor Investment")},
+    {"rank": 4, "id": "tepper", "nameKo": "데이비드 테퍼", "nameEn": "David Tepper", "firm": "Appaloosa Management", "strength": "연준(Fed) 정책·바닥 포착", "titleTerms": ("Tepper", "Appaloosa")},
+    {"rank": 5, "id": "buffett", "nameKo": "워런 버핏", "nameEn": "Warren Buffett", "firm": "Berkshire Hathaway", "strength": "밸류에이션 고점·현금 지표", "titleTerms": ("Buffett", "Berkshire Hathaway")},
 ]
+
+# 요청 제한을 줄이려고 묶어서 요청한다. 버핏은 기사가 많아 다른 사람의 결과를 밀어내므로 따로 요청한다
+GDELT_GROUPS = (("druckenmiller", "marks", "ptj", "tepper"), ("buffett",))
 
 
 def load_existing_data() -> dict:
@@ -46,15 +51,18 @@ def extract_json(text: str) -> dict:
     return json.loads(raw)
 
 
-def fetch_articles(investor: dict) -> list:
-    """GDELT에서 최근 1개월 영문 기사 목록(제목·주소·날짜)을 가져온다."""
+def fetch_articles(investors: list) -> list:
+    """GDELT에서 최근 1개월 영문 기사 목록(제목·주소·날짜)을 한 번의 요청으로 가져온다."""
+    names = " OR ".join(f'"{inv["nameEn"]}"' for inv in investors)
+    if len(investors) > 1:
+        names = f"({names})"
     query = urllib.parse.urlencode({
-        "query": f'"{investor["nameEn"]}" sourcelang:english',
+        "query": f"{names} sourcelang:english",
         "mode": "artlist",
         "format": "json",
         "timespan": "1m",
         "sort": "datedesc",
-        "maxrecords": 30,
+        "maxrecords": 250,
     })
     request = urllib.request.Request(f"{GDELT_URL}?{query}", headers={"User-Agent": "investor-view"})
     for attempt, wait in enumerate(GDELT_WAITS, 1):
@@ -86,6 +94,25 @@ def fetch_articles(investor: dict) -> list:
             "date": date.replace(tzinfo=timezone.utc).astimezone(KST).strftime("%Y-%m-%d"),
         })
     return articles
+
+
+def articles_for(investor: dict, articles: list) -> list:
+    """제목에 투자자(또는 소속 회사) 이름이 있는 기사만 최신순으로 고른다."""
+    pattern = r"\b(" + "|".join(map(re.escape, investor["titleTerms"])) + r")\b"
+    return [a for a in articles if re.search(pattern, a["title"], re.IGNORECASE)][:30]
+
+
+def collect_news() -> dict:
+    """투자자 id별 기사 목록. 요청이 실패한 묶음의 투자자에게는 오류를 담는다."""
+    news = {}
+    for group in GDELT_GROUPS:
+        investors = [inv for inv in INVESTORS if inv["id"] in group]
+        try:
+            articles = fetch_articles(investors)
+            news.update({inv["id"]: articles_for(inv, articles) for inv in investors})
+        except ValueError as e:
+            news.update({inv["id"]: e for inv in investors})
+    return news
 
 
 def clean_text(value) -> str:
@@ -166,11 +193,15 @@ def main():
 
     updated_investors = []
     failed = []
+    serious = False
     changed = 0
+    news = collect_news()
     for inv in INVESTORS:
         prev_record = existing_map.get(inv["id"], {})
         try:
-            articles = fetch_articles(inv)
+            articles = news[inv["id"]]
+            if isinstance(articles, Exception):
+                raise articles
             fresh = None
             if articles:
                 time.sleep(GEMINI_WAIT)
@@ -190,7 +221,7 @@ def main():
             } if prev_record.get("quoteDate") else None
 
             updated_investors.append({
-                **inv,
+                **{k: v for k, v in inv.items() if k != "titleTerms"},
                 **fresh,
                 "previousQuote": previous_quote,
                 "fetchStatus": "ok",
@@ -200,6 +231,7 @@ def main():
             print(f"::notice::{inv['nameKo']} 갱신 ({fresh['quoteDate']}) {fresh['sourceUrl']}")
         except Exception as e:
             failed.append(inv["nameKo"])
+            serious = serious or not TEMPORARY_ERROR.search(str(e))
             print(f"::warning::{inv['nameKo']} 업데이트 실패, 기존 데이터 유지: {e}")
             if prev_record:
                 updated_investors.append({**prev_record, "fetchStatus": "failed"})
@@ -220,8 +252,11 @@ def main():
     )
     print("data.json 저장 완료")
     if failed:
-        # 상태는 저장한 뒤, Actions 실행은 실패로 표시한다
-        sys.exit(f"수집 실패 {len(failed)}건: {', '.join(failed)}")
+        message = f"수집 실패 {len(failed)}건: {', '.join(failed)}"
+        # 전부 실패했거나 일시적이지 않은 오류가 있을 때만 Actions 실행을 실패로 표시한다
+        if serious or len(failed) == len(INVESTORS):
+            sys.exit(message)
+        print(f"::warning::{message} (일시적 오류, 다음 실행에서 다시 시도)")
 
 
 if __name__ == "__main__":
