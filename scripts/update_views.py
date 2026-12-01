@@ -14,6 +14,7 @@ KST = timezone(timedelta(hours=9))
 DATA_PATH = Path("data.json")
 GDELT_URL = "https://api.gdeltproject.org/api/v2/doc/doc"
 GDELT_WAITS = (6, 30, 60, 120, 180)   # GDELT 요청 전 대기(초). 요청 제한(429)이 나면 점점 길게 기다린다
+GDELT_EXTRA_WAITS = (10, 60)   # 한 사람만 다시 찾는 추가 요청은 짧게 시도한다
 GEMINI_RETRY_WAITS = (30, 60)   # Gemini 서버 혼잡(503) 때 재시도 전 대기(초)
 GEMINI_WAIT = 15    # 무료 등급의 분당 요청 한도를 넘지 않기 위한 간격(초)
 MODEL = os.environ.get("GEMINI_MODEL") or "gemini-3.8-flash"
@@ -51,7 +52,7 @@ def extract_json(text: str) -> dict:
     return json.loads(raw)
 
 
-def fetch_articles(investors: list) -> list:
+def fetch_articles(investors: list, waits: tuple = GDELT_WAITS) -> list:
     """GDELT에서 최근 1개월 영문 기사 목록(제목·주소·날짜)을 한 번의 요청으로 가져온다."""
     names = " OR ".join(f'"{inv["nameEn"]}"' for inv in investors)
     if len(investors) > 1:
@@ -65,7 +66,7 @@ def fetch_articles(investors: list) -> list:
         "maxrecords": 250,
     })
     request = urllib.request.Request(f"{GDELT_URL}?{query}", headers={"User-Agent": "investor-view"})
-    for attempt, wait in enumerate(GDELT_WAITS, 1):
+    for attempt, wait in enumerate(waits, 1):
         time.sleep(wait)
         try:
             with urllib.request.urlopen(request, timeout=30) as response:
@@ -73,7 +74,7 @@ def fetch_articles(investors: list) -> list:
             payload = json.loads(body, strict=False)
             break
         except (OSError, ValueError) as e:
-            if attempt == len(GDELT_WAITS):
+            if attempt == len(waits):
                 raise ValueError(f"뉴스 목록 수집 실패(GDELT): {e}")
 
     articles, seen = [], set()
@@ -102,16 +103,41 @@ def articles_for(investor: dict, articles: list) -> list:
     return [a for a in articles if re.search(pattern, a["title"], re.IGNORECASE)][:30]
 
 
+def describe(label: str, articles: list) -> str:
+    """로그용 요약: 받은 기사 수와 날짜 범위."""
+    dates = sorted(a["date"] for a in articles)
+    return f"{label} {len(articles)}건" + (f"({dates[0]}~{dates[-1]})" if dates else "")
+
+
 def collect_news() -> dict:
-    """투자자 id별 기사 목록. 요청이 실패한 묶음의 투자자에게는 오류를 담는다."""
-    news = {}
+    """투자자 id별 기사 목록. 요청이 실패한 투자자에게는 오류를 담는다."""
+    news, report = {}, []
     for group in GDELT_GROUPS:
         investors = [inv for inv in INVESTORS if inv["id"] in group]
+        label = "+".join(inv["id"] for inv in investors)
         try:
             articles = fetch_articles(investors)
-            news.update({inv["id"]: articles_for(inv, articles) for inv in investors})
         except ValueError as e:
             news.update({inv["id"]: e for inv in investors})
+            report.append(f"{label} 실패")
+            continue
+        report.append(describe(label, articles))
+        for inv in investors:
+            matched = articles_for(inv, articles)
+            if not matched and len(investors) == 1:
+                matched = articles[:30]
+            elif not matched:
+                # 묶음 결과에 없으면 다른 사람 기사에 밀렸을 수 있어 한 사람만 다시 찾는다
+                try:
+                    own = fetch_articles([inv], GDELT_EXTRA_WAITS)
+                    titled = articles_for(inv, own)
+                    matched = (titled + [a for a in own if a not in titled])[:30]
+                    report.append(describe(f"{inv['id']} 개별", own))
+                except ValueError as e:
+                    matched = e
+                    report.append(f"{inv['id']} 개별 실패")
+            news[inv["id"]] = matched
+    print(f"::notice::뉴스 요청 결과: {', '.join(report)}")
     return news
 
 
