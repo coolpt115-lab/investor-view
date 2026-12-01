@@ -1,6 +1,6 @@
 {
   "lastUpdated": "2026-12-01 (수동 확인)",
-  "lastChecked": "2026-12-01 09:11 KST",
+  "lastChecked": "2026-12-01 09:25 KST",
   "investors": [
     {
       "rank": 1,
@@ -87,7 +87,7 @@
         "오라클"
       ],
       "previousQuote": null,
-      "fetchStatus": "failed",
+      "fetchStatus": "ok",
       "lastSuccess": "2026-12-01"
     },
     {
