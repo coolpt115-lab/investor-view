@@ -20,8 +20,16 @@ NEWS_URL = "https://news.google.com/rss/search"
 NEWS_WAITS = (2, 15, 45)   # 뉴스 요청 전 대기(초). 실패하면 점점 길게 기다린다
 # Gemini는 실행마다 한 번만 부른다(무료 등급 일일 한도 보호).
 # 서버 혼잡(503)이나 분당 한도(429) 때 재시도 전 대기(초). 일일 한도 초과는 기다려도 풀리지 않으므로 바로 멈춘다.
-GEMINI_RETRY_WAITS = (30, 60, 120, 240)
+GEMINI_RETRY_WAITS = (30, 60, 120)
 MODEL = os.environ.get("GEMINI_MODEL") or "gemini-3.8-flash"
+# 기본 모델이 계속 혼잡(503)하면 차례로 바꿔 시도하는 모델. 쉼표로 구분해 환경 변수로 바꿀 수 있다.
+# 없는 모델(404 등)은 건너뛴다.
+FALLBACK_MODELS = [
+    m.strip()
+    for m in (os.environ.get("GEMINI_FALLBACK_MODELS") or "gemini-flash-latest,gemini-flash-lite-latest").split(",")
+    if m.strip() and m.strip() != MODEL
+]
+FALLBACK_RETRY_WAITS = (20, 60)
 # 잠깐 지나면 풀리는 외부 서비스 오류(요청 제한, 서버 혼잡, 시간 초과)
 TEMPORARY_ERROR = re.compile(r"\b(429|500|502|503|504)\b|timed out|UNAVAILABLE|RESOURCE_EXHAUSTED")
 DAILY_QUOTA = re.compile(r"PerDay|per day|free_tier_requests", re.IGNORECASE)
@@ -149,10 +157,30 @@ def select_views(client: genai.Client, targets: list) -> dict:
 JSON으로만 응답하세요. 위에 나온 모든 id를 포함합니다:
 {{"results": [{{"id": "투자자 id", "index": 0, "stance": "bearish | neutral | bullish | unknown", "summary": "요약", "keywords": ["키워드1", "키워드2"]}}]}}
 """
-    for wait in (*GEMINI_RETRY_WAITS, None):
+    first_error = None
+    for model, waits in [(MODEL, GEMINI_RETRY_WAITS), *((m, FALLBACK_RETRY_WAITS) for m in FALLBACK_MODELS)]:
+        try:
+            results = ask_gemini(client, model, prompt, waits)
+            if model != MODEL:
+                print(f"::notice::대체 모델 {model}로 판단함")
+            return results
+        except Exception as e:
+            text = str(e)
+            if first_error is None:
+                first_error = e
+                # 일시 오류가 아니면(키 오류, 응답 형식 오류 등) 다른 모델로 바꿔도 소용없다
+                if not TEMPORARY_ERROR.search(text) or DAILY_QUOTA.search(text):
+                    raise
+            print(f"::notice::{model} 실패: {text[:120]}")
+    raise first_error
+
+
+def ask_gemini(client: genai.Client, model: str, prompt: str, waits: tuple) -> dict:
+    """한 모델에 묻는다. 일시 오류(503 등)면 waits 간격으로 다시 시도한다."""
+    for wait in (*waits, None):
         try:
             response = client.models.generate_content(
-                model=MODEL,
+                model=model,
                 contents=prompt,
                 config=types.GenerateContentConfig(response_mime_type="application/json"),
             )
@@ -163,7 +191,7 @@ JSON으로만 응답하세요. 위에 나온 모든 id를 포함합니다:
             text = str(e)
             if wait is None or not TEMPORARY_ERROR.search(text) or DAILY_QUOTA.search(text):
                 raise
-            print(f"::notice::Gemini 일시 오류, {wait}초 후 재시도: {text[:120]}")
+            print(f"::notice::{model} 일시 오류, {wait}초 후 재시도: {text[:120]}")
             time.sleep(wait)
 
 
@@ -272,10 +300,12 @@ def main():
         raise RuntimeError("일부 데이터 수집 누락으로 data.json 덮어쓰기를 중단했습니다.")
 
     now_text = now_kst.strftime("%Y-%m-%d %H:%M KST")
-    # lastUpdated는 자료가 실제로 바뀌었을 때만 바꾼다
+    # lastUpdated는 자료가 실제로 바뀌었을 때만, lastChecked는 한 명이라도 확인에 성공했을 때만 바꾼다.
+    # 전부 실패했는데 「마지막 확인」 시각만 새로 바뀌면 최신 자료처럼 보이기 때문이다.
+    all_failed = len(failed) == len(INVESTORS)
     payload = {
         "lastUpdated": now_text if changed else existing.get("lastUpdated", ""),
-        "lastChecked": now_text,
+        "lastChecked": existing.get("lastChecked", "") if all_failed else now_text,
         "investors": updated_investors,
     }
     DATA_PATH.write_text(
@@ -286,7 +316,7 @@ def main():
     if failed:
         message = f"수집 실패 {len(failed)}건: {', '.join(failed)}"
         # 전부 실패했거나 일시적이지 않은 오류가 있을 때만 Actions 실행을 실패로 표시한다
-        if serious or len(failed) == len(INVESTORS):
+        if serious or all_failed:
             sys.exit(message)
         print(f"::warning::{message} (일시적 오류, 다음 실행에서 다시 시도)")
 
