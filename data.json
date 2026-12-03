@@ -1,6 +1,6 @@
 {
-  "lastUpdated": "2026-12-01 (수동 확인)",
-  "lastChecked": "2026-12-02 16:59 KST",
+  "lastUpdated": "2026-12-03 21:36 KST",
+  "lastChecked": "2026-12-03 21:36 KST",
   "investors": [
     {
       "rank": 1,
@@ -9,20 +9,24 @@
       "nameEn": "Stanley Druckenmiller",
       "firm": "Duquesne Family Office",
       "strength": "유동성·금리·거시 전환",
-      "stance": "neutral",
-      "stanceLabel": "중립·방어",
-      "latestQuote": "오스틴 TomorrowX 서밋에서 주식은 롱도 숏도 아닌 '휴식' 상태이며 자본 보전을 우선한다고 밝혔다. 구리는 공매도 중이다.",
-      "quoteDate": "2026-11-17",
-      "source": "TomorrowX 서밋 발언 (24/7 Wall St. 보도)",
-      "sourceUrl": "https://247wallst.com/investing/2026/11/18/stan-druckenmiller-says-hes-taking-a-break-from-stocks/",
+      "stance": "unknown",
+      "stanceLabel": "판단 보류",
+      "latestQuote": "억만장자 스탠리 드럭켄밀러가 팔란티어에 1,500만 달러 규모의 신뢰를 표명했다.",
+      "quoteDate": "2026-12-02",
+      "source": "TradingView (기사 제목 기반 AI 요약)",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxOYXZRNWJBa053Zk51M0lORlkwUTZTNjIyLXFoS0FqU1pFVVNxZTNXQ3VuMWZMcERJQWpVMUdXLUVlbEo0amZhUXlDZHh5UGVROXNSd1BRTmk3SUVKVGtRcGhjNzhOZFFIWkVSeVV6V0oxaGV1X2RvMzlWR0NBbkpDNVlYX0h1VDdLZmRnUGFsX1plQUxYVXF1VE1mUHloZTA0WGphcmIzMDNTMWtycHBsUUZVdnozSVNKVm5PNGNkcXAxZ0lBNkExWmE0WHoyYXFxUlNPcU42Uk50VmdoVjJR?oc=5",
       "keywords": [
-        "주식 휴식",
-        "자본 보전",
-        "구리 공매도"
+        "스탠리 드럭켄밀러",
+        "팔란티어",
+        "투자"
       ],
-      "previousQuote": null,
-      "fetchStatus": "failed",
-      "lastSuccess": "2026-12-01"
+      "previousQuote": {
+        "text": "오스틴 TomorrowX 서밋에서 주식은 롱도 숏도 아닌 '휴식' 상태이며 자본 보전을 우선한다고 밝혔다. 구리는 공매도 중이다.",
+        "date": "2026-11-17",
+        "source": "TomorrowX 서밋 발언 (24/7 Wall St. 보도)"
+      },
+      "fetchStatus": "ok",
+      "lastSuccess": "2026-12-03"
     },
     {
       "rank": 2,
@@ -43,8 +47,8 @@
         "신용 위험"
       ],
       "previousQuote": null,
-      "fetchStatus": "failed",
-      "lastSuccess": "2026-12-01"
+      "fetchStatus": "ok",
+      "lastSuccess": "2026-12-03"
     },
     {
       "rank": 3,
@@ -53,20 +57,24 @@
       "nameEn": "Paul Tudor Jones",
       "firm": "Tudor Investment",
       "strength": "거시 추세 전환",
-      "stance": "bearish",
-      "stanceLabel": "약세·경고",
-      "latestQuote": "연말까지는 랠리 여지가 있으나 2027년은 주식 수급 악화로 매우 어려운 해가 될 수 있다고 경고했다. 유가에는 강세 의견.",
-      "quoteDate": "2026-10-13",
-      "source": "CNBC 인터뷰 (Livewire 보도)",
-      "sourceUrl": "https://www.livewiremarkets.com/wires/billionaire-investor-paul-tudor-jones-warns-2027-could-be-brutal-for-stocks",
+      "stance": "unknown",
+      "stanceLabel": "판단 보류",
+      "latestQuote": "폴 튜더 존스의 투자사가 비트코인 ETF 보유 주식을 136만 주로 거의 두 배 늘렸다.",
+      "quoteDate": "2026-11-28",
+      "source": "24/7 Wall St. (기사 제목 기반 AI 요약)",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNd2sxOHJ0Skd6Rmg5S09hUThrT2wxckh3MnR4SW5DRUl3My1EcUdnTTlIOVN6dmRYS29MSEREZlQ0WXlrTjhDRWJ3TDFYeU9lMjhWUFViOUNvRENNaUlNWFotZ1RKWVl5aklnNEQ1UWc0UFROMThWbWpLenJmS0tkejJ1MVZUbjdQM2tLQl95WTNULUFFLVYwWHA4eHRvVGZ2d0lIR3RqanBjQkFXUEVNaUFUWml1cldUWjBEWEdKVXZkbUd2NVhmbWxEUQ?oc=5",
       "keywords": [
-        "2027 경고",
-        "주식 수급",
-        "유가 강세"
+        "폴 튜더 존스",
+        "비트코인 ETF",
+        "지분 확대"
       ],
-      "previousQuote": null,
-      "fetchStatus": "failed",
-      "lastSuccess": "2026-12-01"
+      "previousQuote": {
+        "text": "연말까지는 랠리 여지가 있으나 2027년은 주식 수급 악화로 매우 어려운 해가 될 수 있다고 경고했다. 유가에는 강세 의견.",
+        "date": "2026-10-13",
+        "source": "CNBC 인터뷰 (Livewire 보도)"
+      },
+      "fetchStatus": "ok",
+      "lastSuccess": "2026-12-03"
     },
     {
       "rank": 4,
@@ -87,8 +95,8 @@
         "오라클"
       ],
       "previousQuote": null,
-      "fetchStatus": "failed",
-      "lastSuccess": "2026-12-01"
+      "fetchStatus": "ok",
+      "lastSuccess": "2026-12-03"
     },
     {
       "rank": 5,
@@ -109,8 +117,8 @@
         "현금"
       ],
       "previousQuote": null,
-      "fetchStatus": "failed",
-      "lastSuccess": "2026-12-01"
+      "fetchStatus": "ok",
+      "lastSuccess": "2026-12-03"
     }
   ]
 }
