@@ -1,6 +1,6 @@
 {
-  "lastUpdated": "2026-12-03 21:36 KST",
-  "lastChecked": "2026-12-03 21:36 KST",
+  "lastUpdated": "2026-12-04 17:56 KST",
+  "lastChecked": "2026-12-04 17:56 KST",
   "investors": [
     {
       "rank": 1,
@@ -26,7 +26,7 @@
         "source": "TomorrowX 서밋 발언 (24/7 Wall St. 보도)"
       },
       "fetchStatus": "ok",
-      "lastSuccess": "2026-12-03"
+      "lastSuccess": "2026-12-04"
     },
     {
       "rank": 2,
@@ -35,20 +35,24 @@
       "nameEn": "Howard Marks",
       "firm": "Oaktree Capital",
       "strength": "시장 사이클(과열·공포)",
-      "stance": "neutral",
-      "stanceLabel": "중립·방어",
-      "latestQuote": "AI의 승자와 수익성은 매우 불확실하지만 외면할 수는 없으며, 가격·분산·신용 위험에 유의해 선별적으로 접근해야 한다는 취지.",
-      "quoteDate": "2026-11-11",
-      "source": "Oaktree 메모 'A Layman Thinks About AI'",
-      "sourceUrl": "https://www.oaktreecapital.com/insights/memo/a-layman-thinks-about-ai",
+      "stance": "unknown",
+      "stanceLabel": "판단 보류",
+      "latestQuote": "하워드 마크스는 최근 13DG 공시를 통해 라이스 애퀴지션 코퍼레이션 3(KRSP) 주식 399,999주를 추가 매수했다.",
+      "quoteDate": "2026-12-04",
+      "source": "GuruFocus (기사 제목 기반 AI 요약)",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPRkFTdVhhSGRVTzJwbUxNcUNIV3pGOUhMQ3kwS0xld3JVcFZVdzl4c1JieFBpNXpBWEVkX1ZnSUp3aURTV1JJSFZyQzJ3LTdwQlY4aDBLSzNSYnctZWpDMHZ5LS1ya0loNFhxSDFiUXlJUzhwdGlZdWgtQ0FrVTFkNGxCdDZldXdlTEVmaXhISXNaMjBjbkNKdEZSZlNocFNpWEJyNkhDS3gzazJhWWVhUGNfaGRoU3g4SmFoMlRPNDQzQQ?oc=5",
       "keywords": [
-        "AI",
-        "선별 투자",
-        "신용 위험"
+        "하워드 마크스",
+        "라이스 애퀴지션 코퍼레이션 3",
+        "13DG 공시"
       ],
-      "previousQuote": null,
+      "previousQuote": {
+        "text": "AI의 승자와 수익성은 매우 불확실하지만 외면할 수는 없으며, 가격·분산·신용 위험에 유의해 선별적으로 접근해야 한다는 취지.",
+        "date": "2026-11-11",
+        "source": "Oaktree 메모 'A Layman Thinks About AI'"
+      },
       "fetchStatus": "ok",
-      "lastSuccess": "2026-12-03"
+      "lastSuccess": "2026-12-04"
     },
     {
       "rank": 3,
@@ -59,22 +63,22 @@
       "strength": "거시 추세 전환",
       "stance": "unknown",
       "stanceLabel": "판단 보류",
-      "latestQuote": "폴 튜더 존스의 투자사가 비트코인 ETF 보유 주식을 136만 주로 거의 두 배 늘렸다.",
-      "quoteDate": "2026-11-28",
-      "source": "24/7 Wall St. (기사 제목 기반 AI 요약)",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNd2sxOHJ0Skd6Rmg5S09hUThrT2wxckh3MnR4SW5DRUl3My1EcUdnTTlIOVN6dmRYS29MSEREZlQ0WXlrTjhDRWJ3TDFYeU9lMjhWUFViOUNvRENNaUlNWFotZ1RKWVl5aklnNEQ1UWc0UFROMThWbWpLenJmS0tkejJ1MVZUbjdQM2tLQl95WTNULUFFLVYwWHA4eHRvVGZ2d0lIR3RqanBjQkFXUEVNaUFUWml1cldUWjBEWEdKVXZkbUd2NVhmbWxEUQ?oc=5",
+      "latestQuote": "폴 튜더 존스 2세는 워런 버핏의 유산이 복리 원칙과 지혜로운 아이디어에 의해 형성되었다고 평가했다.",
+      "quoteDate": "2026-12-03",
+      "source": "Traders Union (기사 제목 기반 AI 요약)",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQQUVDYVVqcU9yUzRyZUR3V2xJT19LaDFTbWR6TWIwUHNjdFRYWWs2dFlqWVB3STFJdFlCdzFpa0I5VEx3RVFBbFZ6UHRidG0zYkVFeXlmVVdyMzFyMW5VbWRDZ3RTLUxBdnV3TzlCUzdHUVJYXzRJZS1FYmQ0QWFDUTllNXR5VkEzdVk0?oc=5",
       "keywords": [
         "폴 튜더 존스",
-        "비트코인 ETF",
-        "지분 확대"
+        "워런 버핏",
+        "복리 원칙"
       ],
       "previousQuote": {
-        "text": "연말까지는 랠리 여지가 있으나 2027년은 주식 수급 악화로 매우 어려운 해가 될 수 있다고 경고했다. 유가에는 강세 의견.",
-        "date": "2026-10-13",
-        "source": "CNBC 인터뷰 (Livewire 보도)"
+        "text": "폴 튜더 존스의 투자사가 비트코인 ETF 보유 주식을 136만 주로 거의 두 배 늘렸다.",
+        "date": "2026-11-28",
+        "source": "24/7 Wall St. (기사 제목 기반 AI 요약)"
       },
       "fetchStatus": "ok",
-      "lastSuccess": "2026-12-03"
+      "lastSuccess": "2026-12-04"
     },
     {
       "rank": 4,
@@ -96,7 +100,7 @@
       ],
       "previousQuote": null,
       "fetchStatus": "ok",
-      "lastSuccess": "2026-12-03"
+      "lastSuccess": "2026-12-04"
     },
     {
       "rank": 5,
@@ -118,7 +122,7 @@
       ],
       "previousQuote": null,
       "fetchStatus": "ok",
-      "lastSuccess": "2026-12-03"
+      "lastSuccess": "2026-12-04"
     }
   ]
 }
