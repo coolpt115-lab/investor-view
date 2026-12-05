@@ -1,6 +1,6 @@
 {
-  "lastUpdated": "2026-12-05 13:11 KST",
-  "lastChecked": "2026-12-05 22:16 KST",
+  "lastUpdated": "2026-12-06 07:41 KST",
+  "lastChecked": "2026-12-06 07:41 KST",
   "investors": [
     {
       "rank": 1,
@@ -11,24 +11,22 @@
       "strength": "유동성·금리·거시 전환",
       "stance": "unknown",
       "stanceLabel": "판단 보류",
-      "latestQuote": "스탠리 드럭켄밀러는 알파벳 주식을 전량 매도하고 아마존 지분을 43% 늘렸으며 또 다른 조 단위 AI 대형주를 매수했다.",
-      "quoteDate": "2026-12-03",
-      "source": "The Motley Fool (기사 제목 기반 AI 요약)",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMi-wFBVV95cUxNcHpuNW5nT3ZrTDhTbTB3WFpEZ3hjZ2JldDkzRkxmbzNYN3VEMzNDMVQ0UTRvZ3hUMWJVck1rMnlBLXpybHN4ZE1fMWIzWmZVcmk3Q2dvN0pkQ2VLVm5TdkcwRWxmQmoyTVRoM2pNUktzS0JNNHNyQTlaWDctMFJ4UWt6c2lfN1RBN2RUMnU5X1EyeXc1Y21tOE9Ra05jSndhX3g5ZnZ2MkNCa1c3MjVJWmphWmp1RmdsR2I1ZENnbjlHZk9EQmJ5N2RZeHM0QWJ2SnRCNzRlRDc5S3VJSEZJeElTbXlEaFhYVG8ycF8xYnNXeXh0NmpLdC1Naw?oc=5",
+      "latestQuote": "스탠리 드럭켄밀러와 조지 소로스를 포함한 8개 대형 펀드가 지난 분기에 휴마나를 매수했고 10개 펀드는 매도했다.",
+      "quoteDate": "2026-12-04",
+      "source": "TIKR.com (기사 제목 기반 AI 요약)",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxNaDd5STZxRnBEcklqUEoydWVCWnBHQ3J1Z044ZF9hQl9aX3k1SmdnekJjSlB4M0RIZzBlM1NrOG5HTDN2bzRXNTNSOFBPRjZPa0F5NkxkVG9XbXRQSnZVdjFWNS1FWmJuTk9nVmNPTjJWT3d4YlkzZ25XeGo1Uk9JQU96RVlrR3FfbzNxRXVJRjlSU2xQYUxibkpRRW1iTk9wdTQ5SGJDWDVlRXpYRFphUy1xYUJMZ0ExUnlSRXI2Q3JuMlBlWVZvLTd0ZTVuRHEt?oc=5",
       "keywords": [
-        "알파벳",
-        "아마존",
-        "AI 대형주",
-        "매수",
-        "매도"
+        "휴마나",
+        "대형 펀드",
+        "매수"
       ],
       "previousQuote": {
-        "text": "억만장자 스탠리 드럭켄밀러가 팔란티어에 1,500만 달러 규모의 신뢰를 표명했다.",
-        "date": "2026-12-02",
-        "source": "TradingView (기사 제목 기반 AI 요약)"
+        "text": "스탠리 드럭켄밀러는 알파벳 주식을 전량 매도하고 아마존 지분을 43% 늘렸으며 또 다른 조 단위 AI 대형주를 매수했다.",
+        "date": "2026-12-03",
+        "source": "The Motley Fool (기사 제목 기반 AI 요약)"
       },
-      "fetchStatus": "failed",
-      "lastSuccess": "2026-12-05"
+      "fetchStatus": "ok",
+      "lastSuccess": "2026-12-06"
     },
     {
       "rank": 2,
@@ -53,8 +51,8 @@
         "date": "2026-11-11",
         "source": "Oaktree 메모 'A Layman Thinks About AI'"
       },
-      "fetchStatus": "failed",
-      "lastSuccess": "2026-12-05"
+      "fetchStatus": "ok",
+      "lastSuccess": "2026-12-06"
     },
     {
       "rank": 3,
@@ -80,8 +78,8 @@
         "date": "2026-12-03",
         "source": "Traders Union (기사 제목 기반 AI 요약)"
       },
-      "fetchStatus": "failed",
-      "lastSuccess": "2026-12-05"
+      "fetchStatus": "ok",
+      "lastSuccess": "2026-12-06"
     },
     {
       "rank": 4,
@@ -92,22 +90,23 @@
       "strength": "연준(Fed) 정책·바닥 포착",
       "stance": "unknown",
       "stanceLabel": "판단 보류",
-      "latestQuote": "드럭켄밀러의 매수와 데이비드 테퍼의 1,600% 이상 지분 확대 속에 SPCX 주식이 인텔을 제치고 엔비디아의 최대 보유 종목이 되었다.",
-      "quoteDate": "2026-12-05",
-      "source": "Stocktwits (기사 제목 기반 AI 요약)",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxQSlktdUdSOFJ2VHRhYWYxQjNpUGdEZXltLXpFeEpRcEFLTl85enBJcjBVUWRTdi16d0JDSVQxOWtMcTQzRkszRVBZWVZQRkdFR2RVQTA0amRPdTluVktKSE15TnZKWlVXUXl6ekNqcklwRmlGRkplSzVnTmE2RFE5dmt2VDFuY250TG9KN3lPWDJxa0dSbEEzZlRZMzdpOWZ3ZjUyNjNMZUFvY2x5ZzNmNm9wQnBLZEVtd2dwUlhEWFlPTGgzaDZQbGZSWGhhWEpUZEhNTEc1ZDlxNUhaamJWV3pxaUZ4OGc?oc=5",
+      "latestQuote": "데이비드 테퍼의 아팔루사는 76억 달러 규모 주식 포트폴리오의 약 42%를 단 3개 종목에 집중 투자하고 있다.",
+      "quoteDate": "2026-12-06",
+      "source": "Yahoo Finance (기사 제목 기반 AI 요약)",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPWVhRdUFpejhtWHNhT3ZPaXdXekhyQ3F3TDI1UVNBSENIUjNVS2VJcjM3NThoazIyNG5YWUg3MWRmWF90OXVDUG1saGRoQ1BNYmJZSlQ4a2RZaVcwbm1Kc3NRZGw3ZVpDdDR2YnpVaU9mbk5NeE9ySU03N3pkVV9nbFE5T2l3NHV0dFhrVjJGRk9wSllBU0FJM1E1aEh2N1NZa2hzajVudW1CZw?oc=5",
       "keywords": [
         "데이비드 테퍼",
-        "SPCX",
-        "지분 확대"
+        "아팔루사",
+        "포트폴리오",
+        "집중 투자"
       ],
       "previousQuote": {
-        "text": "3분기 13F(9/30 기준): 마이크론 비중 확대와 오라클 신규 편입, AMD·브로드컴 전량 매도, 알파벳 축소. 시장 전망 발언은 아니다.",
-        "date": "2026-11-16",
-        "source": "SEC 13F (24/7 Wall St. 보도)"
+        "text": "드럭켄밀러의 매수와 데이비드 테퍼의 1,600% 이상 지분 확대 속에 SPCX 주식이 인텔을 제치고 엔비디아의 최대 보유 종목이 되었다.",
+        "date": "2026-12-05",
+        "source": "Stocktwits (기사 제목 기반 AI 요약)"
       },
-      "fetchStatus": "failed",
-      "lastSuccess": "2026-12-05"
+      "fetchStatus": "ok",
+      "lastSuccess": "2026-12-06"
     },
     {
       "rank": 5,
@@ -128,8 +127,8 @@
         "현금"
       ],
       "previousQuote": null,
-      "fetchStatus": "failed",
-      "lastSuccess": "2026-12-05"
+      "fetchStatus": "ok",
+      "lastSuccess": "2026-12-06"
     }
   ]
 }
