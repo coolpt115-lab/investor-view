@@ -2,7 +2,7 @@ name: Investor Views Update
 
 on:
   schedule:
-    # 주 실행은 외부 예약 서비스(cron-job.org)가 GitHub API로 workflow_dispatch를 호출해 시작한다.
+    # 주 실행은 Google Apps Script 시간 트리거가 GitHub API로 workflow_dispatch를 호출해 시작한다.
     # GitHub 자체 예약은 붐비면 몇 시간 늦거나 빠지므로 예비로만 남겨 둔다 (01·07·13·19시 13분, 한국 시간).
     # 새 자료가 없으면 기존 데이터를 그대로 두므로 겹쳐 돌아도 문제없다
     - cron: "13 16,22,4,10 * * *"
