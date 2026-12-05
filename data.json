@@ -1,6 +1,6 @@
 {
-  "lastUpdated": "2026-12-05 04:01 KST",
-  "lastChecked": "2026-12-05 12:38 KST",
+  "lastUpdated": "2026-12-05 12:45 KST",
+  "lastChecked": "2026-12-05 12:45 KST",
   "investors": [
     {
       "rank": 1,
@@ -90,16 +90,20 @@
       "strength": "연준(Fed) 정책·바닥 포착",
       "stance": "unknown",
       "stanceLabel": "판단 보류",
-      "latestQuote": "3분기 13F(9/30 기준): 마이크론 비중 확대와 오라클 신규 편입, AMD·브로드컴 전량 매도, 알파벳 축소. 시장 전망 발언은 아니다.",
-      "quoteDate": "2026-11-16",
-      "source": "SEC 13F (24/7 Wall St. 보도)",
-      "sourceUrl": "https://247wallst.com/investing/2026/11/26/tepper-trims-alphabet-by-46-and-dumps-broadcom-amd-while-backing-micron-and-oracle/",
+      "latestQuote": "드럭켄밀러의 매수와 데이비드 테퍼의 1,600% 이상 지분 확대 속에 SPCX 주식이 인텔을 제치고 엔비디아의 최대 보유 종목이 되었다.",
+      "quoteDate": "2026-12-05",
+      "source": "Stocktwits (기사 제목 기반 AI 요약)",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxQSlktdUdSOFJ2VHRhYWYxQjNpUGdEZXltLXpFeEpRcEFLTl85enBJcjBVUWRTdi16d0JDSVQxOWtMcTQzRkszRVBZWVZQRkdFR2RVQTA0amRPdTluVktKSE15TnZKWlVXUXl6ekNqcklwRmlGRkplSzVnTmE2RFE5dmt2VDFuY250TG9KN3lPWDJxa0dSbEEzZlRZMzdpOWZ3ZjUyNjNMZUFvY2x5ZzNmNm9wQnBLZEVtd2dwUlhEWFlPTGgzaDZQbGZSWGhhWEpUZEhNTEc1ZDlxNUhaamJWV3pxaUZ4OGc?oc=5",
       "keywords": [
-        "13F",
-        "마이크론",
-        "오라클"
+        "데이비드 테퍼",
+        "SPCX",
+        "지분 확대"
       ],
-      "previousQuote": null,
+      "previousQuote": {
+        "text": "3분기 13F(9/30 기준): 마이크론 비중 확대와 오라클 신규 편입, AMD·브로드컴 전량 매도, 알파벳 축소. 시장 전망 발언은 아니다.",
+        "date": "2026-11-16",
+        "source": "SEC 13F (24/7 Wall St. 보도)"
+      },
       "fetchStatus": "ok",
       "lastSuccess": "2026-12-05"
     },
