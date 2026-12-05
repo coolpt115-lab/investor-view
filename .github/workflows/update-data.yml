@@ -2,8 +2,9 @@ name: Investor Views Update
 
 on:
   schedule:
-    # 매일 01:13, 07:13, 13:13, 19:13 (한국 시간). GitHub 예약 실행은 붐비면 늦어지거나 빠지므로
-    # 하루 네 번 걸어 둔다. 새 자료가 없으면 기존 데이터를 그대로 두므로 자주 돌아도 문제없다
+    # 주 실행은 외부 예약 서비스(cron-job.org)가 GitHub API로 workflow_dispatch를 호출해 시작한다.
+    # GitHub 자체 예약은 붐비면 몇 시간 늦거나 빠지므로 예비로만 남겨 둔다 (01·07·13·19시 13분, 한국 시간).
+    # 새 자료가 없으면 기존 데이터를 그대로 두므로 겹쳐 돌아도 문제없다
     - cron: "13 16,22,4,10 * * *"
   workflow_dispatch:
 
@@ -18,13 +19,13 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - name: 저장소 체크아웃
-        uses: actions/checkout@v4
+        uses: actions/checkout@v5
         with:
           # 대기하던 실행도 앞선 실행이 커밋한 최신 상태에서 시작한다
           ref: ${{ github.ref_name }}
 
       - name: Python 설정
-        uses: actions/setup-python@v5
+        uses: actions/setup-python@v6
         with:
           python-version: "3.11"
 
