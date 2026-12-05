@@ -1,6 +1,6 @@
 {
-  "lastUpdated": "2026-12-05 12:45 KST",
-  "lastChecked": "2026-12-05 12:45 KST",
+  "lastUpdated": "2026-12-05 13:11 KST",
+  "lastChecked": "2026-12-05 13:11 KST",
   "investors": [
     {
       "rank": 1,
@@ -11,19 +11,21 @@
       "strength": "유동성·금리·거시 전환",
       "stance": "unknown",
       "stanceLabel": "판단 보류",
-      "latestQuote": "억만장자 스탠리 드럭켄밀러가 팔란티어에 1,500만 달러 규모의 신뢰를 표명했다.",
-      "quoteDate": "2026-12-02",
-      "source": "TradingView (기사 제목 기반 AI 요약)",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxOYXZRNWJBa053Zk51M0lORlkwUTZTNjIyLXFoS0FqU1pFVVNxZTNXQ3VuMWZMcERJQWpVMUdXLUVlbEo0amZhUXlDZHh5UGVROXNSd1BRTmk3SUVKVGtRcGhjNzhOZFFIWkVSeVV6V0oxaGV1X2RvMzlWR0NBbkpDNVlYX0h1VDdLZmRnUGFsX1plQUxYVXF1VE1mUHloZTA0WGphcmIzMDNTMWtycHBsUUZVdnozSVNKVm5PNGNkcXAxZ0lBNkExWmE0WHoyYXFxUlNPcU42Uk50VmdoVjJR?oc=5",
+      "latestQuote": "스탠리 드럭켄밀러는 알파벳 주식을 전량 매도하고 아마존 지분을 43% 늘렸으며 또 다른 조 단위 AI 대형주를 매수했다.",
+      "quoteDate": "2026-12-03",
+      "source": "The Motley Fool (기사 제목 기반 AI 요약)",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMi-wFBVV95cUxNcHpuNW5nT3ZrTDhTbTB3WFpEZ3hjZ2JldDkzRkxmbzNYN3VEMzNDMVQ0UTRvZ3hUMWJVck1rMnlBLXpybHN4ZE1fMWIzWmZVcmk3Q2dvN0pkQ2VLVm5TdkcwRWxmQmoyTVRoM2pNUktzS0JNNHNyQTlaWDctMFJ4UWt6c2lfN1RBN2RUMnU5X1EyeXc1Y21tOE9Ra05jSndhX3g5ZnZ2MkNCa1c3MjVJWmphWmp1RmdsR2I1ZENnbjlHZk9EQmJ5N2RZeHM0QWJ2SnRCNzRlRDc5S3VJSEZJeElTbXlEaFhYVG8ycF8xYnNXeXh0NmpLdC1Naw?oc=5",
       "keywords": [
-        "스탠리 드럭켄밀러",
-        "팔란티어",
-        "투자"
+        "알파벳",
+        "아마존",
+        "AI 대형주",
+        "매수",
+        "매도"
       ],
       "previousQuote": {
-        "text": "오스틴 TomorrowX 서밋에서 주식은 롱도 숏도 아닌 '휴식' 상태이며 자본 보전을 우선한다고 밝혔다. 구리는 공매도 중이다.",
-        "date": "2026-11-17",
-        "source": "TomorrowX 서밋 발언 (24/7 Wall St. 보도)"
+        "text": "억만장자 스탠리 드럭켄밀러가 팔란티어에 1,500만 달러 규모의 신뢰를 표명했다.",
+        "date": "2026-12-02",
+        "source": "TradingView (기사 제목 기반 AI 요약)"
       },
       "fetchStatus": "ok",
       "lastSuccess": "2026-12-05"
