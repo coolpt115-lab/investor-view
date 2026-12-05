@@ -27,7 +27,7 @@
         "date": "2026-12-02",
         "source": "TradingView (기사 제목 기반 AI 요약)"
       },
-      "fetchStatus": "ok",
+      "fetchStatus": "failed",
       "lastSuccess": "2026-12-05"
     },
     {
@@ -53,7 +53,7 @@
         "date": "2026-11-11",
         "source": "Oaktree 메모 'A Layman Thinks About AI'"
       },
-      "fetchStatus": "ok",
+      "fetchStatus": "failed",
       "lastSuccess": "2026-12-05"
     },
     {
@@ -80,7 +80,7 @@
         "date": "2026-12-03",
         "source": "Traders Union (기사 제목 기반 AI 요약)"
       },
-      "fetchStatus": "ok",
+      "fetchStatus": "failed",
       "lastSuccess": "2026-12-05"
     },
     {
@@ -106,7 +106,7 @@
         "date": "2026-11-16",
         "source": "SEC 13F (24/7 Wall St. 보도)"
       },
-      "fetchStatus": "ok",
+      "fetchStatus": "failed",
       "lastSuccess": "2026-12-05"
     },
     {
@@ -128,7 +128,7 @@
         "현금"
       ],
       "previousQuote": null,
-      "fetchStatus": "ok",
+      "fetchStatus": "failed",
       "lastSuccess": "2026-12-05"
     }
   ]
