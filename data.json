@@ -1,6 +1,6 @@
 {
-  "lastUpdated": "2026-12-06 07:41 KST",
-  "lastChecked": "2026-12-07 01:51 KST",
+  "lastUpdated": "2026-12-07 07:46 KST",
+  "lastChecked": "2026-12-07 07:46 KST",
   "investors": [
     {
       "rank": 1,
@@ -37,19 +37,19 @@
       "strength": "시장 사이클(과열·공포)",
       "stance": "unknown",
       "stanceLabel": "판단 보류",
-      "latestQuote": "하워드 마크스는 최근 13DG 공시를 통해 라이스 애퀴지션 코퍼레이션 3(KRSP) 주식 399,999주를 추가 매수했다.",
-      "quoteDate": "2026-12-04",
-      "source": "GuruFocus (기사 제목 기반 AI 요약)",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPRkFTdVhhSGRVTzJwbUxNcUNIV3pGOUhMQ3kwS0xld3JVcFZVdzl4c1JieFBpNXpBWEVkX1ZnSUp3aURTV1JJSFZyQzJ3LTdwQlY4aDBLSzNSYnctZWpDMHZ5LS1ya0loNFhxSDFiUXlJUzhwdGlZdWgtQ0FrVTFkNGxCdDZldXdlTEVmaXhISXNaMjBjbkNKdEZSZlNocFNpWEJyNkhDS3gzazJhWWVhUGNfaGRoU3g4SmFoMlRPNDQzQQ?oc=5",
+      "latestQuote": "하워드 마크스는 버핏의 우위는 기다릴 줄 아는 규율이었다고 말했다.",
+      "quoteDate": "2026-12-07",
+      "source": "www.tokenpost.com (기사 제목 기반 AI 요약)",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE9ZWFVlSEdEZ2ZGN0VUUlN1OVNQTHp1MzhBQ0lNMHVLZUdrNEhLN2dDQ1VXZk1TM2I1bUppdHV2XzZSZTZhcUktUllKNmNIeWVDaGcta0ZyaUU?oc=5",
       "keywords": [
         "하워드 마크스",
-        "라이스 애퀴지션 코퍼레이션 3",
-        "13DG 공시"
+        "워런 버핏",
+        "규율"
       ],
       "previousQuote": {
-        "text": "AI의 승자와 수익성은 매우 불확실하지만 외면할 수는 없으며, 가격·분산·신용 위험에 유의해 선별적으로 접근해야 한다는 취지.",
-        "date": "2026-11-11",
-        "source": "Oaktree 메모 'A Layman Thinks About AI'"
+        "text": "하워드 마크스는 최근 13DG 공시를 통해 라이스 애퀴지션 코퍼레이션 3(KRSP) 주식 399,999주를 추가 매수했다.",
+        "date": "2026-12-04",
+        "source": "GuruFocus (기사 제목 기반 AI 요약)"
       },
       "fetchStatus": "ok",
       "lastSuccess": "2026-12-07"
