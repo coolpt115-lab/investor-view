@@ -25,7 +25,7 @@
         "date": "2026-12-03",
         "source": "The Motley Fool (기사 제목 기반 AI 요약)"
       },
-      "fetchStatus": "ok",
+      "fetchStatus": "failed",
       "lastSuccess": "2026-12-07"
     },
     {
@@ -51,7 +51,7 @@
         "date": "2026-12-04",
         "source": "GuruFocus (기사 제목 기반 AI 요약)"
       },
-      "fetchStatus": "ok",
+      "fetchStatus": "failed",
       "lastSuccess": "2026-12-07"
     },
     {
@@ -78,7 +78,7 @@
         "date": "2026-12-03",
         "source": "Traders Union (기사 제목 기반 AI 요약)"
       },
-      "fetchStatus": "ok",
+      "fetchStatus": "failed",
       "lastSuccess": "2026-12-07"
     },
     {
@@ -105,7 +105,7 @@
         "date": "2026-12-05",
         "source": "Stocktwits (기사 제목 기반 AI 요약)"
       },
-      "fetchStatus": "ok",
+      "fetchStatus": "failed",
       "lastSuccess": "2026-12-07"
     },
     {
@@ -127,7 +127,7 @@
         "현금"
       ],
       "previousQuote": null,
-      "fetchStatus": "ok",
+      "fetchStatus": "failed",
       "lastSuccess": "2026-12-07"
     }
   ]
