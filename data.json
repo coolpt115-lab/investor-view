@@ -1,6 +1,6 @@
 {
-  "lastUpdated": "2026-12-07 07:46 KST",
-  "lastChecked": "2026-12-10 01:51 KST",
+  "lastUpdated": "2026-12-10 07:49 KST",
+  "lastChecked": "2026-12-10 07:49 KST",
   "investors": [
     {
       "rank": 1,
@@ -63,20 +63,19 @@
       "strength": "거시 추세 전환",
       "stance": "unknown",
       "stanceLabel": "판단 보류",
-      "latestQuote": "폴 튜더 존스의 회사는 마이크로소프트 지분을 93.9% 줄이고 SK하이닉스와 이리듐 포지션을 신규 편입했다.",
-      "quoteDate": "2026-12-05",
-      "source": "24/7 Wall St. (기사 제목 기반 AI 요약)",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxOc0VIV2g3NVJVcWRHTG4tRlNaazlUM2pRclJTYi1Gd24tYi1NRk5FU2RNSFpBWGJjWlpiZUp2VmlGaVo1QXZLV1pET0x4YndZeUdTMUROaGJDZ29Vc1hDZl82NDhPTEZEUFVuQmRKdmxZUVZQWGNCTFRneTZfYU9TVmYybVZpTm14Y2lfSE9yblc3LXRkT1A4N1ZPaEdLUEpNWDNzR0x6eGtrVkJBUWlJeWs2RDhPMENrN3FmX0swQndQbHNqa1MtaXd2LWZ6QVdQWWMxQ0J2MldyZ2NFZEtZMU5lZThMSGFp?oc=5",
+      "latestQuote": "폴 튜더 존스는 인공지능의 발전이 점점 더 많은 관심을 끌고 있다고 언급했다.",
+      "quoteDate": "2026-12-10",
+      "source": "Traders Union (기사 제목 기반 AI 요약)",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOaW1QU3lsWWhwNjRESEExbm53TTZNaWNCRDA5UnRDbDFHVDlJY0Y3d21XOGhsZHNEYVlMQWhjMFNNNFgybm0zVlgzQTAyMFNTSXA1WWgzaVU3UnpiT3lzZk4yODNOX2dBOTNqcF9yMjdtMXNKN0xUTDBoNVZGdEdQc2cyZw?oc=5",
       "keywords": [
         "폴 튜더 존스",
-        "마이크로소프트",
-        "SK하이닉스",
-        "이리듐"
+        "인공지능",
+        "AI"
       ],
       "previousQuote": {
-        "text": "폴 튜더 존스 2세는 워런 버핏의 유산이 복리 원칙과 지혜로운 아이디어에 의해 형성되었다고 평가했다.",
-        "date": "2026-12-03",
-        "source": "Traders Union (기사 제목 기반 AI 요약)"
+        "text": "폴 튜더 존스의 회사는 마이크로소프트 지분을 93.9% 줄이고 SK하이닉스와 이리듐 포지션을 신규 편입했다.",
+        "date": "2026-12-05",
+        "source": "24/7 Wall St. (기사 제목 기반 AI 요약)"
       },
       "fetchStatus": "ok",
       "lastSuccess": "2026-12-10"
