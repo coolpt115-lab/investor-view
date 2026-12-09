@@ -1,6 +1,6 @@
 {
   "lastUpdated": "2026-12-07 07:46 KST",
-  "lastChecked": "2026-12-09 19:50 KST",
+  "lastChecked": "2026-12-10 01:51 KST",
   "investors": [
     {
       "rank": 1,
@@ -26,7 +26,7 @@
         "source": "The Motley Fool (기사 제목 기반 AI 요약)"
       },
       "fetchStatus": "ok",
-      "lastSuccess": "2026-12-09"
+      "lastSuccess": "2026-12-10"
     },
     {
       "rank": 2,
@@ -52,7 +52,7 @@
         "source": "GuruFocus (기사 제목 기반 AI 요약)"
       },
       "fetchStatus": "ok",
-      "lastSuccess": "2026-12-09"
+      "lastSuccess": "2026-12-10"
     },
     {
       "rank": 3,
@@ -79,7 +79,7 @@
         "source": "Traders Union (기사 제목 기반 AI 요약)"
       },
       "fetchStatus": "ok",
-      "lastSuccess": "2026-12-09"
+      "lastSuccess": "2026-12-10"
     },
     {
       "rank": 4,
@@ -106,7 +106,7 @@
         "source": "Stocktwits (기사 제목 기반 AI 요약)"
       },
       "fetchStatus": "ok",
-      "lastSuccess": "2026-12-09"
+      "lastSuccess": "2026-12-10"
     },
     {
       "rank": 5,
@@ -128,7 +128,7 @@
       ],
       "previousQuote": null,
       "fetchStatus": "ok",
-      "lastSuccess": "2026-12-09"
+      "lastSuccess": "2026-12-10"
     }
   ]
 }
