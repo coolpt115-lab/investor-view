@@ -1,6 +1,6 @@
 {
-  "lastUpdated": "2026-12-10 07:49 KST",
-  "lastChecked": "2026-12-11 07:49 KST",
+  "lastUpdated": "2026-12-11 20:33 KST",
+  "lastChecked": "2026-12-11 20:33 KST",
   "investors": [
     {
       "rank": 1,
@@ -25,7 +25,7 @@
         "date": "2026-12-03",
         "source": "The Motley Fool (기사 제목 기반 AI 요약)"
       },
-      "fetchStatus": "failed",
+      "fetchStatus": "ok",
       "lastSuccess": "2026-12-11"
     },
     {
@@ -51,7 +51,7 @@
         "date": "2026-12-04",
         "source": "GuruFocus (기사 제목 기반 AI 요약)"
       },
-      "fetchStatus": "failed",
+      "fetchStatus": "ok",
       "lastSuccess": "2026-12-11"
     },
     {
@@ -77,7 +77,7 @@
         "date": "2026-12-05",
         "source": "24/7 Wall St. (기사 제목 기반 AI 요약)"
       },
-      "fetchStatus": "failed",
+      "fetchStatus": "ok",
       "lastSuccess": "2026-12-11"
     },
     {
@@ -89,22 +89,23 @@
       "strength": "연준(Fed) 정책·바닥 포착",
       "stance": "unknown",
       "stanceLabel": "판단 보류",
-      "latestQuote": "데이비드 테퍼의 아팔루사는 76억 달러 규모 주식 포트폴리오의 약 42%를 단 3개 종목에 집중 투자하고 있다.",
-      "quoteDate": "2026-12-06",
-      "source": "Yahoo Finance (기사 제목 기반 AI 요약)",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPWVhRdUFpejhtWHNhT3ZPaXdXekhyQ3F3TDI1UVNBSENIUjNVS2VJcjM3NThoazIyNG5YWUg3MWRmWF90OXVDUG1saGRoQ1BNYmJZSlQ4a2RZaVcwbm1Kc3NRZGw3ZVpDdDR2YnpVaU9mbk5NeE9ySU03N3pkVV9nbFE5T2l3NHV0dFhrVjJGRk9wSllBU0FJM1E1aEh2N1NZa2hzajVudW1CZw?oc=5",
+      "latestQuote": "데이비드 테퍼는 지난 3분기에 마이크론과 스페이스X 지분을 늘린 반면 아마존과 TSMC 지분은 축소했다.",
+      "quoteDate": "2026-12-08",
+      "source": "Pluang (기사 제목 기반 AI 요약)",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMifkFVX3lxTE9KanNJNm9SVmtLVUlOU2hIMl9hWTZCRlBwS1NINjlWYWhRNG9PZ01xX1lvYUVpX2R3LXBOaklWcHRuWWVqQTBGSzNEdUZrOEdoMmFydDFwT3pRaGY5UnFKMEhDWERKZ2lYenF6OGdmQUNEZ19NWmp0SEtXOG82Zw?oc=5",
       "keywords": [
         "데이비드 테퍼",
-        "아팔루사",
-        "포트폴리오",
-        "집중 투자"
+        "마이크론",
+        "스페이스X",
+        "아마존",
+        "TSMC"
       ],
       "previousQuote": {
-        "text": "드럭켄밀러의 매수와 데이비드 테퍼의 1,600% 이상 지분 확대 속에 SPCX 주식이 인텔을 제치고 엔비디아의 최대 보유 종목이 되었다.",
-        "date": "2026-12-05",
-        "source": "Stocktwits (기사 제목 기반 AI 요약)"
+        "text": "데이비드 테퍼의 아팔루사는 76억 달러 규모 주식 포트폴리오의 약 42%를 단 3개 종목에 집중 투자하고 있다.",
+        "date": "2026-12-06",
+        "source": "Yahoo Finance (기사 제목 기반 AI 요약)"
       },
-      "fetchStatus": "failed",
+      "fetchStatus": "ok",
       "lastSuccess": "2026-12-11"
     },
     {
@@ -126,7 +127,7 @@
         "현금"
       ],
       "previousQuote": null,
-      "fetchStatus": "failed",
+      "fetchStatus": "ok",
       "lastSuccess": "2026-12-11"
     }
   ]
