@@ -1,6 +1,6 @@
 {
-  "lastUpdated": "2026-12-11 20:33 KST",
-  "lastChecked": "2026-12-12 17:12 KST",
+  "lastUpdated": "2026-12-12 19:50 KST",
+  "lastChecked": "2026-12-12 19:50 KST",
   "investors": [
     {
       "rank": 1,
@@ -89,21 +89,19 @@
       "strength": "연준(Fed) 정책·바닥 포착",
       "stance": "unknown",
       "stanceLabel": "판단 보류",
-      "latestQuote": "데이비드 테퍼는 지난 3분기에 마이크론과 스페이스X 지분을 늘린 반면 아마존과 TSMC 지분은 축소했다.",
-      "quoteDate": "2026-12-08",
-      "source": "Pluang (기사 제목 기반 AI 요약)",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMifkFVX3lxTE9KanNJNm9SVmtLVUlOU2hIMl9hWTZCRlBwS1NINjlWYWhRNG9PZ01xX1lvYUVpX2R3LXBOaklWcHRuWWVqQTBGSzNEdUZrOEdoMmFydDFwT3pRaGY5UnFKMEhDWERKZ2lYenF6OGdmQUNEZ19NWmp0SEtXOG82Zw?oc=5",
+      "latestQuote": "데이비드 테퍼의 램리서치 매수 이후 밸류에이션 논쟁이 가열되는 가운데 해당 종목이 주목받고 있다.",
+      "quoteDate": "2026-12-09",
+      "source": "Simply Wall St (기사 제목 기반 AI 요약)",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxQSzNQOTk0ODEzaTZSMW5wcGZsaE16ODkxNEE2bWZUd051SVA0WkJlUUFvaEVSamdnbkVTOEtUVUh4R09vWFBOZ0NtUTREWWNTRFNWN3I1TkVWRmFDYXJ5UmgxdVpVQlF0TFZhMjFQYktRTVE4SlJoTGtES2lqa3FVZ1F4ZWpNaml3V1FCZEI3eFJDUmotdnYtS3duNml4dFViRUNvNUpMem95STFoVDZSXzE5R3ZiU1d1MGdDdEVvZUFoMFVaOGhHSFpTX1ZqZGFXMFhr0gHYAUFVX3lxTFBrWXYxTWsydlZYSGN1N1lJaDJIWER4OXVkWVIwX01iZnV2OFUzMElrUVA2Q0Rlc3gzUTVhN1VzZ2VETkY5X0I5VGpLeGRCa2tjb2dRUmJfcVZzRVhaUUJ4aUNJeEJab01Dd283RmZSSmUxeFlUYXM1enhQR3FmcmFhZDdoVUZiWWRlZVdBeGpDWS1KOExkRHhEV2U4M0Vjb1dwZ0RpQ21hZ203LURJR1NFUDRCSlFMVDdWUUU5TnZWUXpRSWVKN3hDc0l1Y3c4cDNJNFBCZlk2Qw?oc=5",
       "keywords": [
-        "데이비드 테퍼",
-        "마이크론",
-        "스페이스X",
-        "아마존",
-        "TSMC"
+        "램리서치",
+        "매수",
+        "밸류에이션"
       ],
       "previousQuote": {
-        "text": "데이비드 테퍼의 아팔루사는 76억 달러 규모 주식 포트폴리오의 약 42%를 단 3개 종목에 집중 투자하고 있다.",
-        "date": "2026-12-06",
-        "source": "Yahoo Finance (기사 제목 기반 AI 요약)"
+        "text": "데이비드 테퍼는 지난 3분기에 마이크론과 스페이스X 지분을 늘린 반면 아마존과 TSMC 지분은 축소했다.",
+        "date": "2026-12-08",
+        "source": "Pluang (기사 제목 기반 AI 요약)"
       },
       "fetchStatus": "ok",
       "lastSuccess": "2026-12-12"
