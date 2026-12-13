@@ -1,6 +1,6 @@
 {
-  "lastUpdated": "2026-12-12 19:50 KST",
-  "lastChecked": "2026-12-14 01:51 KST",
+  "lastUpdated": "2026-12-14 04:00 KST",
+  "lastChecked": "2026-12-14 04:00 KST",
   "investors": [
     {
       "rank": 1,
@@ -11,19 +11,20 @@
       "strength": "유동성·금리·거시 전환",
       "stance": "unknown",
       "stanceLabel": "판단 보류",
-      "latestQuote": "스탠리 드럭켄밀러와 조지 소로스를 포함한 8개 대형 펀드가 지난 분기에 휴마나를 매수했고 10개 펀드는 매도했다.",
-      "quoteDate": "2026-12-04",
-      "source": "TIKR.com (기사 제목 기반 AI 요약)",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxNaDd5STZxRnBEcklqUEoydWVCWnBHQ3J1Z044ZF9hQl9aX3k1SmdnekJjSlB4M0RIZzBlM1NrOG5HTDN2bzRXNTNSOFBPRjZPa0F5NkxkVG9XbXRQSnZVdjFWNS1FWmJuTk9nVmNPTjJWT3d4YlkzZ25XeGo1Uk9JQU96RVlrR3FfbzNxRXVJRjlSU2xQYUxibkpRRW1iTk9wdTQ5SGJDWDVlRXpYRFphUy1xYUJMZ0ExUnlSRXI2Q3JuMlBlWVZvLTd0ZTVuRHEt?oc=5",
+      "latestQuote": "스탠리 드럭켄밀러의 듀케인 패밀리 오피스 2026년 3분기 포트폴리오 업데이트가 공개되었다.",
+      "quoteDate": "2026-12-12",
+      "source": "Seeking Alpha (기사 제목 기반 AI 요약)",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOcWRMSGltaVU3S2tLNDhCNDJsNjBRV0RmX0tKOFJ0ZVo1dWtKT2YzRkhZbHVQVEdDMUtvUV8xUlhTMm9KbUJhM2M3ejQ2a3RHN09tbU1hbDh5aV81WF9RdkdGenNmV0JDN2VGTTRQTmJuVGJVUEVEbW5ka0NzVVpPLVZFQmVqekx1Q0JGdjZ1WXQxZGxKTFNNMjBtTENqWHNsTG9KZVBad0JNYTJCa09Ccmd3Qk9CcTRic1NDbg?oc=5",
       "keywords": [
-        "휴마나",
-        "대형 펀드",
-        "매수"
+        "듀케인 패밀리 오피스",
+        "포트폴리오",
+        "3분기",
+        "13F"
       ],
       "previousQuote": {
-        "text": "스탠리 드럭켄밀러는 알파벳 주식을 전량 매도하고 아마존 지분을 43% 늘렸으며 또 다른 조 단위 AI 대형주를 매수했다.",
-        "date": "2026-12-03",
-        "source": "The Motley Fool (기사 제목 기반 AI 요약)"
+        "text": "스탠리 드럭켄밀러와 조지 소로스를 포함한 8개 대형 펀드가 지난 분기에 휴마나를 매수했고 10개 펀드는 매도했다.",
+        "date": "2026-12-04",
+        "source": "TIKR.com (기사 제목 기반 AI 요약)"
       },
       "fetchStatus": "ok",
       "lastSuccess": "2026-12-14"
