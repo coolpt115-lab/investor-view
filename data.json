@@ -1,6 +1,6 @@
 {
-  "lastUpdated": "2026-12-15 07:49 KST",
-  "lastChecked": "2026-12-16 01:51 KST",
+  "lastUpdated": "2026-12-16 07:49 KST",
+  "lastChecked": "2026-12-16 07:49 KST",
   "investors": [
     {
       "rank": 1,
@@ -90,19 +90,20 @@
       "strength": "연준(Fed) 정책·바닥 포착",
       "stance": "unknown",
       "stanceLabel": "판단 보류",
-      "latestQuote": "데이비드 테퍼의 아팔루사는 지난 분기에 코어위브 주식을 추가했으나 해당 주식은 올해 43% 폭락하여 나스닥 100에서 제외되고 있다.",
-      "quoteDate": "2026-12-15",
-      "source": "24/7 Wall St. (기사 제목 기반 AI 요약)",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMijgJBVV95cUxPVTFlN1JBTkxnOFkzVFk0LTY4UXI1VFRHeElObkZEZ2o2c0dQZHRrRkhGSkMzUHJBRjRCYlhYQnBNQnVsR2ZpcV9UMldXTTl1VDU0LWgxMm04M3hZNFItWVJ1cUp0RFNEVjBScHBKVFU0eVdPTGdkY0lmZzA5TWYwYkJlbDhsMUp6ZTdFck14cEE4bUFocW5lWXRpelVzTHFIMk10S3BjYl9pUTd6dkVNU3YyNkxES0ZaQkJNS05tZlJmOW9uZDJKbWpKa2xKOXpuMjg4U1QtamtsX21RLVNlTTROVE9peUhjQkZjSlZCX2h5c0F0ampzUmN3UzE4eVlpQ19aejh4WDhibkhNZWc?oc=5",
+      "latestQuote": "데이비드 테퍼는 샬럿의 미래에 대한 비전을 공유하며 인공지능(AI)을 수용한다고 밝혔다.",
+      "quoteDate": "2026-12-16",
+      "source": "WSOC TV (기사 제목 기반 AI 요약)",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNRlo3TEdCZFFKQjFURWpwSFV1SlZkbUZrSVFDbTQySlI3SWo3N2lSeUtiRms3N3NnQ3drSVQ5THA2VEhUcTdPRVZxMTcwSm5yMU9yaGV5YVJIV0M4ZDRDckp5VnhmYTM1TEdqYVdfVnFBcmFPeWlKTTdNSnZJaHd0Y3NYRE1YVk9NS1B6LXRoeFJnY2dRSDdZRVVIV1dHQmN2cFJmclhKVDN1RlhBdkZLUmtLWkM2TWl2ZWfSAc4BQVVfeXFMTVFyeEd3QkFTRUcyRGZPS1JSU3pEUFNnd0dGa3g5U1NSMTVPLXZ6MTdHTEduVVpQS1BHbS1sSzlocXd2aE9uSkNYUDN5cjRHVEtLdXdOWER4SXR4V2YzcHVLZ2dnZkN2UVoybl94bzZpMllxMGpwWTlQZ195U2YwUmFLZ1IxVnNHTHdYU1NaRmt1c3FadkQxZVM0dHJsMG1EcHVTbEI5aXVWZmg5X01sU1E5c0JnZEJrbWV5NzJ1RUhOT05kOXg0LUdJamxoUUE?oc=5",
       "keywords": [
-        "코어위브",
-        "아팔루사",
-        "나스닥100"
+        "데이비드 테퍼",
+        "샬럿",
+        "인공지능",
+        "AI"
       ],
       "previousQuote": {
-        "text": "데이비드 테퍼의 램리서치 매수 이후 밸류에이션 논쟁이 가열되는 가운데 해당 종목이 주목받고 있다.",
-        "date": "2026-12-09",
-        "source": "Simply Wall St (기사 제목 기반 AI 요약)"
+        "text": "데이비드 테퍼의 아팔루사는 지난 분기에 코어위브 주식을 추가했으나 해당 주식은 올해 43% 폭락하여 나스닥 100에서 제외되고 있다.",
+        "date": "2026-12-15",
+        "source": "24/7 Wall St. (기사 제목 기반 AI 요약)"
       },
       "fetchStatus": "ok",
       "lastSuccess": "2026-12-16"
