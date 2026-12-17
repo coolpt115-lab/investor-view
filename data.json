@@ -1,6 +1,6 @@
 {
-  "lastUpdated": "2026-12-16 07:49 KST",
-  "lastChecked": "2026-12-17 07:49 KST",
+  "lastUpdated": "2026-12-17 11:21 KST",
+  "lastChecked": "2026-12-17 11:21 KST",
   "investors": [
     {
       "rank": 1,
@@ -11,20 +11,19 @@
       "strength": "유동성·금리·거시 전환",
       "stance": "unknown",
       "stanceLabel": "판단 보류",
-      "latestQuote": "스탠리 드럭켄밀러의 듀케인 패밀리 오피스 2026년 3분기 포트폴리오 업데이트가 공개되었다.",
-      "quoteDate": "2026-12-12",
-      "source": "Seeking Alpha (기사 제목 기반 AI 요약)",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOcWRMSGltaVU3S2tLNDhCNDJsNjBRV0RmX0tKOFJ0ZVo1dWtKT2YzRkhZbHVQVEdDMUtvUV8xUlhTMm9KbUJhM2M3ejQ2a3RHN09tbU1hbDh5aV81WF9RdkdGenNmV0JDN2VGTTRQTmJuVGJVUEVEbW5ka0NzVVpPLVZFQmVqekx1Q0JGdjZ1WXQxZGxKTFNNMjBtTENqWHNsTG9KZVBad0JNYTJCa09Ccmd3Qk9CcTRic1NDbg?oc=5",
+      "latestQuote": "스탠리 드럭켄밀러와 코모란트가 에픽리스퍼의 스팩을 지원한다.",
+      "quoteDate": "2026-12-14",
+      "source": "Institutional Investor (기사 제목 기반 AI 요약)",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOM0JwUzZ1dUQ2MVFVeVNld3VaTlF0OU4zLWRlemNKYVlIR3p2STkza0U5T3l5SWZFemZTUmU4ZVM0ZlV4SHZ3aC1NM1dDTHNoMi1QM1BBVnJJWk5aX0VGZHJ1aEF5X1RiUEo3YzVBRVIzRHBmcy1VbXROTUxCUzVsc0doU0pFNnJlQmY4RU9TWFQzaWtQ?oc=5",
       "keywords": [
-        "듀케인 패밀리 오피스",
-        "포트폴리오",
-        "3분기",
-        "13F"
+        "스탠리 드럭켄밀러",
+        "에픽리스퍼",
+        "스팩"
       ],
       "previousQuote": {
-        "text": "스탠리 드럭켄밀러와 조지 소로스를 포함한 8개 대형 펀드가 지난 분기에 휴마나를 매수했고 10개 펀드는 매도했다.",
-        "date": "2026-12-04",
-        "source": "TIKR.com (기사 제목 기반 AI 요약)"
+        "text": "스탠리 드럭켄밀러의 듀케인 패밀리 오피스 2026년 3분기 포트폴리오 업데이트가 공개되었다.",
+        "date": "2026-12-12",
+        "source": "Seeking Alpha (기사 제목 기반 AI 요약)"
       },
       "fetchStatus": "ok",
       "lastSuccess": "2026-12-17"
