@@ -1,6 +1,6 @@
 {
-  "lastUpdated": "2026-12-17 11:21 KST",
-  "lastChecked": "2026-12-18 07:49 KST",
+  "lastUpdated": "2026-12-18 10:28 KST",
+  "lastChecked": "2026-12-18 10:28 KST",
   "investors": [
     {
       "rank": 1,
@@ -37,19 +37,19 @@
       "strength": "시장 사이클(과열·공포)",
       "stance": "unknown",
       "stanceLabel": "판단 보류",
-      "latestQuote": "하워드 마크스는 버핏의 우위는 기다릴 줄 아는 규율이었다고 말했다.",
-      "quoteDate": "2026-12-07",
-      "source": "www.tokenpost.com (기사 제목 기반 AI 요약)",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE9ZWFVlSEdEZ2ZGN0VUUlN1OVNQTHp1MzhBQ0lNMHVLZUdrNEhLN2dDQ1VXZk1TM2I1bUppdHV2XzZSZTZhcUktUllKNmNIeWVDaGcta0ZyaUU?oc=5",
+      "latestQuote": "하워드 마크스는 버핏 이후 버크셔 해서웨이가 더 평범한 성과를 보일 것으로 예상한다.",
+      "quoteDate": "2026-12-18",
+      "source": "TIKR.com (기사 제목 기반 AI 요약)",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMizwFBVV95cUxNeU10NEJfU0FSQ3JXREdSUWNFOHZzRUdhYkxRbjBWcWd0Mmx6U3NacmxCUDI1eHB1RzdwMndNUER0a0ZsM3hnVUt5cUxULTRUV2M4TThWSVRmc0JkOE10WG1XZmc4LTNMZk9nN0lDWVctN18xMnVXbUZETGhwQWdsVml5Vi05RjVhU1EtV3NDUXZLMktzcERnWWFpZGJmY1J2MGVSZTVjZmtNbGxUYWQyd2xtbTNUeGJjTWphSFhMRGhLQWFWQ3FfMFA5UWFyYlk?oc=5",
       "keywords": [
         "하워드 마크스",
-        "워런 버핏",
-        "규율"
+        "버크셔 해서웨이",
+        "워런 버핏"
       ],
       "previousQuote": {
-        "text": "하워드 마크스는 최근 13DG 공시를 통해 라이스 애퀴지션 코퍼레이션 3(KRSP) 주식 399,999주를 추가 매수했다.",
-        "date": "2026-12-04",
-        "source": "GuruFocus (기사 제목 기반 AI 요약)"
+        "text": "하워드 마크스는 버핏의 우위는 기다릴 줄 아는 규율이었다고 말했다.",
+        "date": "2026-12-07",
+        "source": "www.tokenpost.com (기사 제목 기반 AI 요약)"
       },
       "fetchStatus": "ok",
       "lastSuccess": "2026-12-18"
