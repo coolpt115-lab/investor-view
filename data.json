@@ -1,6 +1,6 @@
 {
-  "lastUpdated": "2026-12-21 07:49 KST",
-  "lastChecked": "2026-12-22 19:50 KST",
+  "lastUpdated": "2026-12-23 01:51 KST",
+  "lastChecked": "2026-12-23 01:51 KST",
   "investors": [
     {
       "rank": 1,
@@ -11,24 +11,21 @@
       "strength": "유동성·금리·거시 전환",
       "stance": "unknown",
       "stanceLabel": "판단 보류",
-      "latestQuote": "스탠리 드럭켄밀러는 AI 데이터센터 운영업체에 크게 베팅하는 한편 마이크론, 인텔, 브로드컴에서 철수했다.",
-      "quoteDate": "2026-12-21",
-      "source": "BigGo Finance (기사 제목 기반 AI 요약)",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5nSEc3MHJTTVlfZ0x0OVViN0tkMVYydFdKeDdCaDZoc29DX25zeGdUVmh2WjI3SUJrR1ZkbGJpdlU4TGsycmNlYXQtZ0pRMkZoUjJlZ3BPeUhKb28xdmhNbEp0U0VYZzZ1R1JEYmlEcUxkVWhUZ2c?oc=5",
+      "latestQuote": "스탠리 드럭켄밀러는 씨게이트에 7.1% 비중의 스토리지 투자를 단행했다.",
+      "quoteDate": "2026-12-23",
+      "source": "24/7 Wall St. (기사 제목 기반 AI 요약)",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxOSW55cGhDZC0wSDR3dXA5ZXN5NjhDODlyY3YxdXU3Tm90Tkp1azFQcmRZaUZHejRIc0JhNFRtTHoxUk54SGJ1WTVPSEtRSzlCMFBLQVBteFNxWXJta3lBWmdqWXQwcTExWnFSUWYxeDhVS0tia29LVkFrTUFEN2xOS1JhYUtxODNqdWgzeDdxNHdTV0stOWl3UVgtR1R6elRBdUlMX05mQkZWYkpOdnlDQVBsZGk1eFRURzBTb19Fc1V2aE9oMTNPa0hzLTNNNE5ZcDVid3dndkI?oc=5",
       "keywords": [
         "스탠리 드럭켄밀러",
-        "마이크론",
-        "인텔",
-        "브로드컴",
-        "AI 데이터센터"
+        "씨게이트"
       ],
       "previousQuote": {
-        "text": "스탠리 드럭켄밀러와 코모란트가 에픽리스퍼의 스팩을 지원한다.",
-        "date": "2026-12-14",
-        "source": "Institutional Investor (기사 제목 기반 AI 요약)"
+        "text": "스탠리 드럭켄밀러는 AI 데이터센터 운영업체에 크게 베팅하는 한편 마이크론, 인텔, 브로드컴에서 철수했다.",
+        "date": "2026-12-21",
+        "source": "BigGo Finance (기사 제목 기반 AI 요약)"
       },
-      "fetchStatus": "failed",
-      "lastSuccess": "2026-12-22"
+      "fetchStatus": "ok",
+      "lastSuccess": "2026-12-23"
     },
     {
       "rank": 2,
@@ -53,8 +50,8 @@
         "date": "2026-12-07",
         "source": "www.tokenpost.com (기사 제목 기반 AI 요약)"
       },
-      "fetchStatus": "failed",
-      "lastSuccess": "2026-12-22"
+      "fetchStatus": "ok",
+      "lastSuccess": "2026-12-23"
     },
     {
       "rank": 3,
@@ -79,8 +76,8 @@
         "date": "2026-12-05",
         "source": "24/7 Wall St. (기사 제목 기반 AI 요약)"
       },
-      "fetchStatus": "failed",
-      "lastSuccess": "2026-12-22"
+      "fetchStatus": "ok",
+      "lastSuccess": "2026-12-23"
     },
     {
       "rank": 4,
@@ -105,8 +102,8 @@
         "date": "2026-12-16",
         "source": "WSOC TV (기사 제목 기반 AI 요약)"
       },
-      "fetchStatus": "failed",
-      "lastSuccess": "2026-12-22"
+      "fetchStatus": "ok",
+      "lastSuccess": "2026-12-23"
     },
     {
       "rank": 5,
@@ -127,8 +124,8 @@
         "현금"
       ],
       "previousQuote": null,
-      "fetchStatus": "failed",
-      "lastSuccess": "2026-12-22"
+      "fetchStatus": "ok",
+      "lastSuccess": "2026-12-23"
     }
   ]
 }
