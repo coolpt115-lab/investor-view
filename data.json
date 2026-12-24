@@ -1,6 +1,6 @@
 {
-  "lastUpdated": "2026-12-23 01:51 KST",
-  "lastChecked": "2026-12-25 01:51 KST",
+  "lastUpdated": "2026-12-25 06:16 KST",
+  "lastChecked": "2026-12-25 06:16 KST",
   "investors": [
     {
       "rank": 1,
@@ -11,18 +11,20 @@
       "strength": "유동성·금리·거시 전환",
       "stance": "unknown",
       "stanceLabel": "판단 보류",
-      "latestQuote": "스탠리 드럭켄밀러는 씨게이트에 7.1% 비중의 스토리지 투자를 단행했다.",
-      "quoteDate": "2026-12-23",
-      "source": "24/7 Wall St. (기사 제목 기반 AI 요약)",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxOSW55cGhDZC0wSDR3dXA5ZXN5NjhDODlyY3YxdXU3Tm90Tkp1azFQcmRZaUZHejRIc0JhNFRtTHoxUk54SGJ1WTVPSEtRSzlCMFBLQVBteFNxWXJta3lBWmdqWXQwcTExWnFSUWYxeDhVS0tia29LVkFrTUFEN2xOS1JhYUtxODNqdWgzeDdxNHdTV0stOWl3UVgtR1R6elRBdUlMX05mQkZWYkpOdnlDQVBsZGk1eFRURzBTb19Fc1V2aE9oMTNPa0hzLTNNNE5ZcDVid3dndkI?oc=5",
+      "latestQuote": "스탠리 드럭켄밀러는 인공지능 혁명 초기에 매도했던 팔란티어 주식을 다시 매수했다.",
+      "quoteDate": "2026-12-25",
+      "source": "The Motley Fool (기사 제목 기반 AI 요약)",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMigwJBVV95cUxQenZyQnpDNUQ3Z01mOEZpV0JqSHREWXYzcEVZUllaaC1zYlhiTnoxX2lkelBZSlFmSjdQRUVHaGZjWTUzTlRBVVdJa0g4VUJnRHQxV1dZcDlPQXNfX3ItWmhPVlRraWdnWEd3Z0Q3TmxYLXF4UkxGcDVlYmphRnI2TVpDUnptSnRpbTJhZUlBRkRicEZSR1A5X1BmSkpVZUw5U1NTVXVBU2xoYXpzVk00QVQ4WWtHWDEtVWFMSWY0dEhvQUpWMTUwLURtWWhFQmhjdWtUR2FVZHJaLVNrTWpVRlJuX09vZFhIUkFpTHhQLWhwc1ZyS1VER0R0TnRJNGpEZWU4?oc=5",
       "keywords": [
         "스탠리 드럭켄밀러",
-        "씨게이트"
+        "팔란티어",
+        "인공지능",
+        "매수"
       ],
       "previousQuote": {
-        "text": "스탠리 드럭켄밀러는 AI 데이터센터 운영업체에 크게 베팅하는 한편 마이크론, 인텔, 브로드컴에서 철수했다.",
-        "date": "2026-12-21",
-        "source": "BigGo Finance (기사 제목 기반 AI 요약)"
+        "text": "스탠리 드럭켄밀러는 씨게이트에 7.1% 비중의 스토리지 투자를 단행했다.",
+        "date": "2026-12-23",
+        "source": "24/7 Wall St. (기사 제목 기반 AI 요약)"
       },
       "fetchStatus": "ok",
       "lastSuccess": "2026-12-25"
