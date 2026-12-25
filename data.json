@@ -1,6 +1,6 @@
 {
-  "lastUpdated": "2026-12-25 20:29 KST",
-  "lastChecked": "2026-12-26 06:18 KST",
+  "lastUpdated": "2026-12-26 07:49 KST",
+  "lastChecked": "2026-12-26 07:49 KST",
   "investors": [
     {
       "rank": 1,
@@ -9,22 +9,22 @@
       "nameEn": "Stanley Druckenmiller",
       "firm": "Duquesne Family Office",
       "strength": "유동성·금리·거시 전환",
-      "stance": "unknown",
-      "stanceLabel": "판단 보류",
-      "latestQuote": "스탠리 드럭켄밀러는 인공지능 혁명 초기에 매도했던 팔란티어 주식을 다시 매수했다.",
-      "quoteDate": "2026-12-25",
-      "source": "The Motley Fool (기사 제목 기반 AI 요약)",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMigwJBVV95cUxQenZyQnpDNUQ3Z01mOEZpV0JqSHREWXYzcEVZUllaaC1zYlhiTnoxX2lkelBZSlFmSjdQRUVHaGZjWTUzTlRBVVdJa0g4VUJnRHQxV1dZcDlPQXNfX3ItWmhPVlRraWdnWEd3Z0Q3TmxYLXF4UkxGcDVlYmphRnI2TVpDUnptSnRpbTJhZUlBRkRicEZSR1A5X1BmSkpVZUw5U1NTVXVBU2xoYXpzVk00QVQ4WWtHWDEtVWFMSWY0dEhvQUpWMTUwLURtWWhFQmhjdWtUR2FVZHJaLVNrTWpVRlJuX09vZFhIUkFpTHhQLWhwc1ZyS1VER0R0TnRJNGpEZWU4?oc=5",
+      "stance": "bearish",
+      "stanceLabel": "약세·경고",
+      "latestQuote": "스탠리 드럭켄밀러는 2026년 AI 주식이 하락하기 전에 AMD와 알파벳을 전량 매도하고 자신은 참여하지 않겠다고 말했다.",
+      "quoteDate": "2026-12-26",
+      "source": "24/7 Wall St. (기사 제목 기반 AI 요약)",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiywJBVV95cUxNYUFZODY2OS02dHMxaGRoNVM4WjZ6ODhqM25QNzlTZXlhRmlHM2RYSHR6YTdoczZSS29wWUlHczNNM3JaLXJOaXhNcGJPZjJSbWl0Zmxxd2RWQ0kzS1dBSFRFQVQ5aFZGSW9Ja0NFWnYzZV9vc0JGYkJBQlFJN29reXJjNGYzY0FtaDlHUnA0aTVRRmVYSUlkUGZjOGphXzhIZHBoV3BUSDhETU1SV19fU0lRVmFOZ2p3TTNmMldWclU1NTd5a05PNXZyNV9JUXFwNXZfbkhXVE1yaHNkV1FURlpyMjVyY0hkUExnajJwTVFtX0FReGpnamoyeV9hZXU1NW1PQm1wMVdXQUZ1dUQycnBCcXAtS1VYbWMzVldlNjBVeWNJQ1pfYVV5QnV5UjRtTmRvZUF6RW9CMGtCX2owRlRKZEV2OHB5cG9v?oc=5",
       "keywords": [
         "스탠리 드럭켄밀러",
-        "팔란티어",
-        "인공지능",
-        "매수"
+        "AMD",
+        "알파벳",
+        "AI 주식"
       ],
       "previousQuote": {
-        "text": "스탠리 드럭켄밀러는 씨게이트에 7.1% 비중의 스토리지 투자를 단행했다.",
-        "date": "2026-12-23",
-        "source": "24/7 Wall St. (기사 제목 기반 AI 요약)"
+        "text": "스탠리 드럭켄밀러는 인공지능 혁명 초기에 매도했던 팔란티어 주식을 다시 매수했다.",
+        "date": "2026-12-25",
+        "source": "The Motley Fool (기사 제목 기반 AI 요약)"
       },
       "fetchStatus": "ok",
       "lastSuccess": "2026-12-26"
