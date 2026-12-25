@@ -1,6 +1,6 @@
 {
-  "lastUpdated": "2026-12-25 06:16 KST",
-  "lastChecked": "2026-12-25 19:50 KST",
+  "lastUpdated": "2026-12-25 20:29 KST",
+  "lastChecked": "2026-12-25 20:29 KST",
   "investors": [
     {
       "rank": 1,
@@ -88,21 +88,21 @@
       "nameEn": "David Tepper",
       "firm": "Appaloosa Management",
       "strength": "연준(Fed) 정책·바닥 포착",
-      "stance": "unknown",
-      "stanceLabel": "판단 보류",
-      "latestQuote": "데이비드 테퍼의 아팔루사는 3분기에 엔비디아 지분을 31% 늘려 현재 지분 가치가 2억 8,200만 달러에 달한다.",
-      "quoteDate": "2026-12-20",
-      "source": "FourWeekMBA (기사 제목 기반 AI 요약)",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNWF8taUhhNEtKa0JMOHU1RXZRWTRoX0pfTkt4OFFuXzZCUml4WlRBYXhGaVBILU5UQVJXWmtzZWl4NnZyaFBMZmgtMU9RbDl0VzhramxQVksybTU5aEM0Rk9pUlloOE5XbVhEbFhFZk9wY1pTMzJzeDNBbHYwWGZ1YW03RF9wRnFDZWc?oc=5",
+      "stance": "bearish",
+      "stanceLabel": "약세·경고",
+      "latestQuote": "데이비드 테퍼는 1929년 사례를 언급하며 인공지능 지출에 대해 경고했다.",
+      "quoteDate": "2026-12-22",
+      "source": "The Motley Fool (기사 제목 기반 AI 요약)",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxOeHQxc2puYkFzYUtzWmRfQkxLZnJ4ZTlzWjVhYnBhNHlfQ18yeVQ4WUV0ejBlT1ljdG11WWZaNzlIeGxsd0dEcUpOOXZidmdzOVM1NUo3c2RvQXR5azVvSVlLLXRmRzU5OGRVU0NTdXF6czRZYVJ2cS1jd3k3NWJGbXlkV1ZfbWNIdko3RWE4UDJwV0gyRDZWVUQxR05DdDFoTHl3emZ5bU5sTG9TQkl5TWtZcDRzNlFJU0RpOUNxRHBieDZXMWNyc0NSX0dLZERXT0dSWUZQM2VzX01heXcyV1ozR20?oc=5",
       "keywords": [
-        "데이비드 테퍼",
-        "아팔루사",
-        "엔비디아"
+        "1929년",
+        "AI 지출 경고",
+        "인공지능"
       ],
       "previousQuote": {
-        "text": "데이비드 테퍼는 샬럿의 미래에 대한 비전을 공유하며 인공지능(AI)을 수용한다고 밝혔다.",
-        "date": "2026-12-16",
-        "source": "WSOC TV (기사 제목 기반 AI 요약)"
+        "text": "데이비드 테퍼의 아팔루사는 3분기에 엔비디아 지분을 31% 늘려 현재 지분 가치가 2억 8,200만 달러에 달한다.",
+        "date": "2026-12-20",
+        "source": "FourWeekMBA (기사 제목 기반 AI 요약)"
       },
       "fetchStatus": "ok",
       "lastSuccess": "2026-12-25"
