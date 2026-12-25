@@ -1,6 +1,6 @@
 {
   "lastUpdated": "2026-12-25 20:29 KST",
-  "lastChecked": "2026-12-25 20:29 KST",
+  "lastChecked": "2026-12-26 01:51 KST",
   "investors": [
     {
       "rank": 1,
@@ -27,7 +27,7 @@
         "source": "24/7 Wall St. (기사 제목 기반 AI 요약)"
       },
       "fetchStatus": "ok",
-      "lastSuccess": "2026-12-25"
+      "lastSuccess": "2026-12-26"
     },
     {
       "rank": 2,
@@ -53,7 +53,7 @@
         "source": "www.tokenpost.com (기사 제목 기반 AI 요약)"
       },
       "fetchStatus": "ok",
-      "lastSuccess": "2026-12-25"
+      "lastSuccess": "2026-12-26"
     },
     {
       "rank": 3,
@@ -79,7 +79,7 @@
         "source": "24/7 Wall St. (기사 제목 기반 AI 요약)"
       },
       "fetchStatus": "ok",
-      "lastSuccess": "2026-12-25"
+      "lastSuccess": "2026-12-26"
     },
     {
       "rank": 4,
@@ -105,7 +105,7 @@
         "source": "FourWeekMBA (기사 제목 기반 AI 요약)"
       },
       "fetchStatus": "ok",
-      "lastSuccess": "2026-12-25"
+      "lastSuccess": "2026-12-26"
     },
     {
       "rank": 5,
@@ -127,7 +127,7 @@
       ],
       "previousQuote": null,
       "fetchStatus": "ok",
-      "lastSuccess": "2026-12-25"
+      "lastSuccess": "2026-12-26"
     }
   ]
 }
