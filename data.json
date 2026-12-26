@@ -1,6 +1,6 @@
 {
-  "lastUpdated": "2026-12-26 07:49 KST",
-  "lastChecked": "2026-12-27 01:51 KST",
+  "lastUpdated": "2026-12-27 05:06 KST",
+  "lastChecked": "2026-12-27 05:06 KST",
   "investors": [
     {
       "rank": 1,
@@ -9,22 +9,21 @@
       "nameEn": "Stanley Druckenmiller",
       "firm": "Duquesne Family Office",
       "strength": "유동성·금리·거시 전환",
-      "stance": "bearish",
-      "stanceLabel": "약세·경고",
-      "latestQuote": "스탠리 드럭켄밀러는 2026년 AI 주식이 하락하기 전에 AMD와 알파벳을 전량 매도하고 자신은 참여하지 않겠다고 말했다.",
-      "quoteDate": "2026-12-26",
-      "source": "24/7 Wall St. (기사 제목 기반 AI 요약)",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiywJBVV95cUxNYUFZODY2OS02dHMxaGRoNVM4WjZ6ODhqM25QNzlTZXlhRmlHM2RYSHR6YTdoczZSS29wWUlHczNNM3JaLXJOaXhNcGJPZjJSbWl0Zmxxd2RWQ0kzS1dBSFRFQVQ5aFZGSW9Ja0NFWnYzZV9vc0JGYkJBQlFJN29reXJjNGYzY0FtaDlHUnA0aTVRRmVYSUlkUGZjOGphXzhIZHBoV3BUSDhETU1SV19fU0lRVmFOZ2p3TTNmMldWclU1NTd5a05PNXZyNV9JUXFwNXZfbkhXVE1yaHNkV1FURlpyMjVyY0hkUExnajJwTVFtX0FReGpnamoyeV9hZXU1NW1PQm1wMVdXQUZ1dUQycnBCcXAtS1VYbWMzVldlNjBVeWNJQ1pfYVV5QnV5UjRtTmRvZUF6RW9CMGtCX2owRlRKZEV2OHB5cG9v?oc=5",
+      "stance": "unknown",
+      "stanceLabel": "판단 보류",
+      "latestQuote": "스탠리 드럭켄밀러는 단지 돈을 잃지 않으려고 노력하고 있을 뿐이라고 말했으나, 그의 포트폴리오 중 29%는 한 성장주에 담겨 있다.",
+      "quoteDate": "2026-12-27",
+      "source": "The Motley Fool (기사 제목 기반 AI 요약)",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNVkEzaE1LSDk4dGxRVlFsVWR0WVhNN2xXVU90a09VQzNJdzNMMUw2c3A1dU5tdUhYdkZVd1VNNFU3LTZBNG1NcEs3R0gzS2JxQ0lvUVg2bFc1M0dUSEQwOUdGcmMyTUh3LVVDMkR2LUdHckpNQlltUUdwaXZMM3NHVzVmSzB2T1NrdGF6VU84NjdKVGtDeW9mQ1Z2cmZGcGtfUEx0V09qcGl4bEhEaGxGakFXdkNKamM5T3dyNkFwWkhlb0VUZXZJ?oc=5",
       "keywords": [
-        "스탠리 드럭켄밀러",
-        "AMD",
-        "알파벳",
-        "AI 주식"
+        "Stanley Druckenmiller",
+        "포트폴리오",
+        "성장주"
       ],
       "previousQuote": {
-        "text": "스탠리 드럭켄밀러는 인공지능 혁명 초기에 매도했던 팔란티어 주식을 다시 매수했다.",
-        "date": "2026-12-25",
-        "source": "The Motley Fool (기사 제목 기반 AI 요약)"
+        "text": "스탠리 드럭켄밀러는 2026년 AI 주식이 하락하기 전에 AMD와 알파벳을 전량 매도하고 자신은 참여하지 않겠다고 말했다.",
+        "date": "2026-12-26",
+        "source": "24/7 Wall St. (기사 제목 기반 AI 요약)"
       },
       "fetchStatus": "ok",
       "lastSuccess": "2026-12-27"
@@ -88,21 +87,21 @@
       "nameEn": "David Tepper",
       "firm": "Appaloosa Management",
       "strength": "연준(Fed) 정책·바닥 포착",
-      "stance": "bearish",
-      "stanceLabel": "약세·경고",
-      "latestQuote": "데이비드 테퍼는 1929년 사례를 언급하며 인공지능 지출에 대해 경고했다.",
-      "quoteDate": "2026-12-22",
-      "source": "The Motley Fool (기사 제목 기반 AI 요약)",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxOeHQxc2puYkFzYUtzWmRfQkxLZnJ4ZTlzWjVhYnBhNHlfQ18yeVQ4WUV0ejBlT1ljdG11WWZaNzlIeGxsd0dEcUpOOXZidmdzOVM1NUo3c2RvQXR5azVvSVlLLXRmRzU5OGRVU0NTdXF6czRZYVJ2cS1jd3k3NWJGbXlkV1ZfbWNIdko3RWE4UDJwV0gyRDZWVUQxR05DdDFoTHl3emZ5bU5sTG9TQkl5TWtZcDRzNlFJU0RpOUNxRHBieDZXMWNyc0NSX0dLZERXT0dSWUZQM2VzX01heXcyV1ozR20?oc=5",
+      "stance": "unknown",
+      "stanceLabel": "판단 보류",
+      "latestQuote": "SPCX 주식이 엔비디아의 최대 보유 종목으로서 인텔을 제친 가운데, 드럭켄밀러가 매수하고 테퍼는 지분을 1,600% 이상 늘렸다.",
+      "quoteDate": "2026-12-26",
+      "source": "Stocktwits (기사 제목 기반 AI 요약)",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxQSlktdUdSOFJ2VHRhYWYxQjNpUGdEZXltLXpFeEpRcEFLTl85enBJcjBVUWRTdi16d0JDSVQxOWtMcTQzRkszRVBZWVZQRkdFR2RVQTA0amRPdTluVktKSE15TnZKWlVXUXl6ekNqcklwRmlGRkplSzVnTmE2RFE5dmt2VDFuY250TG9KN3lPWDJxa0dSbEEzZlRZMzdpOWZ3ZjUyNjNMZUFvY2x5ZzNmNm9wQnBLZEVtd2dwUlhEWFlPTGgzaDZQbGZSWGhhWEpUZEhNTEc1ZDlxNUhaamJWV3pxaUZ4OGc?oc=5",
       "keywords": [
-        "1929년",
-        "AI 지출 경고",
-        "인공지능"
+        "David Tepper",
+        "SPCX",
+        "지분 확대"
       ],
       "previousQuote": {
-        "text": "데이비드 테퍼의 아팔루사는 3분기에 엔비디아 지분을 31% 늘려 현재 지분 가치가 2억 8,200만 달러에 달한다.",
-        "date": "2026-12-20",
-        "source": "FourWeekMBA (기사 제목 기반 AI 요약)"
+        "text": "데이비드 테퍼는 1929년 사례를 언급하며 인공지능 지출에 대해 경고했다.",
+        "date": "2026-12-22",
+        "source": "The Motley Fool (기사 제목 기반 AI 요약)"
       },
       "fetchStatus": "ok",
       "lastSuccess": "2026-12-27"
