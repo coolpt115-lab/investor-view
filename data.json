@@ -1,6 +1,6 @@
 {
-  "lastUpdated": "2026-12-27 05:06 KST",
-  "lastChecked": "2026-12-30 01:51 KST",
+  "lastUpdated": "2026-12-30 07:12 KST",
+  "lastChecked": "2026-12-30 07:12 KST",
   "investors": [
     {
       "rank": 1,
@@ -89,19 +89,19 @@
       "strength": "연준(Fed) 정책·바닥 포착",
       "stance": "unknown",
       "stanceLabel": "판단 보류",
-      "latestQuote": "SPCX 주식이 엔비디아의 최대 보유 종목으로서 인텔을 제친 가운데, 드럭켄밀러가 매수하고 테퍼는 지분을 1,600% 이상 늘렸다.",
-      "quoteDate": "2026-12-26",
-      "source": "Stocktwits (기사 제목 기반 AI 요약)",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxQSlktdUdSOFJ2VHRhYWYxQjNpUGdEZXltLXpFeEpRcEFLTl85enBJcjBVUWRTdi16d0JDSVQxOWtMcTQzRkszRVBZWVZQRkdFR2RVQTA0amRPdTluVktKSE15TnZKWlVXUXl6ekNqcklwRmlGRkplSzVnTmE2RFE5dmt2VDFuY250TG9KN3lPWDJxa0dSbEEzZlRZMzdpOWZ3ZjUyNjNMZUFvY2x5ZzNmNm9wQnBLZEVtd2dwUlhEWFlPTGgzaDZQbGZSWGhhWEpUZEhNTEc1ZDlxNUhaamJWV3pxaUZ4OGc?oc=5",
+      "latestQuote": "데이비드 테퍼가 전력 대기업 2곳의 지분을 축소하는 동시에 캘리포니아 유틸리티 한 곳의 주식 250만 주를 매수했다.",
+      "quoteDate": "2026-12-30",
+      "source": "The Globe and Mail (기사 제목 기반 AI 요약)",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiqgJBVV95cUxNOXVDN0M0VVItMlFzOUttZXRKMTNTMEdXa0pnTHFLdEQ4aFoyZ1JIcHdBZ1ZTdzdEaW9XWWJZSUNYSFhmMVRDMzJfOS1rdW05SWhkRVloSjhIeEpCS2NsT3hEdXpxcEZYaHRvRlhEeXRWV01YTjAyd05zZzRuMDFVUTBIUXl6QW9YaXZoOVJyc2E5OS1Feno5dW5GemNpd1FGUTdFVGduT0ExUE1RaGdWaThqWDJLdElRZU9UZ0NpLWhsRFNhUk5BVjRsZS0tYThHbzB3TkIxS015MnJYeF94bzhweUIwV1NOZjN6TElockRYaHREX09jY2MzMHB6anZmbmw0WTFGeEJzclJvaWNsZG5NSDBrMXBOM3hZN2FNYlljVFo2ZUF4ZU53?oc=5",
       "keywords": [
-        "David Tepper",
-        "SPCX",
-        "지분 확대"
+        "데이비드 테퍼",
+        "캘리포니아 유틸리티",
+        "지분 매수"
       ],
       "previousQuote": {
-        "text": "데이비드 테퍼는 1929년 사례를 언급하며 인공지능 지출에 대해 경고했다.",
-        "date": "2026-12-22",
-        "source": "The Motley Fool (기사 제목 기반 AI 요약)"
+        "text": "SPCX 주식이 엔비디아의 최대 보유 종목으로서 인텔을 제친 가운데, 드럭켄밀러가 매수하고 테퍼는 지분을 1,600% 이상 늘렸다.",
+        "date": "2026-12-26",
+        "source": "Stocktwits (기사 제목 기반 AI 요약)"
       },
       "fetchStatus": "ok",
       "lastSuccess": "2026-12-30"
