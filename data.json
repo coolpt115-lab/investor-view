@@ -1,6 +1,6 @@
 {
-  "lastUpdated": "2026-12-30 07:12 KST",
-  "lastChecked": "2026-12-30 07:49 KST",
+  "lastUpdated": "2026-12-30 11:43 KST",
+  "lastChecked": "2026-12-30 11:43 KST",
   "investors": [
     {
       "rank": 1,
@@ -11,19 +11,19 @@
       "strength": "유동성·금리·거시 전환",
       "stance": "unknown",
       "stanceLabel": "판단 보류",
-      "latestQuote": "스탠리 드럭켄밀러는 단지 돈을 잃지 않으려고 노력하고 있을 뿐이라고 말했으나, 그의 포트폴리오 중 29%는 한 성장주에 담겨 있다.",
-      "quoteDate": "2026-12-27",
-      "source": "The Motley Fool (기사 제목 기반 AI 요약)",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNVkEzaE1LSDk4dGxRVlFsVWR0WVhNN2xXVU90a09VQzNJdzNMMUw2c3A1dU5tdUhYdkZVd1VNNFU3LTZBNG1NcEs3R0gzS2JxQ0lvUVg2bFc1M0dUSEQwOUdGcmMyTUh3LVVDMkR2LUdHckpNQlltUUdwaXZMM3NHVzVmSzB2T1NrdGF6VU84NjdKVGtDeW9mQ1Z2cmZGcGtfUEx0V09qcGl4bEhEaGxGakFXdkNKamM5T3dyNkFwWkhlb0VUZXZJ?oc=5",
+      "latestQuote": "스탠리 드럭켄밀러와 3개의 다른 대형 펀드가 고점 대비 35% 하락한 배릭 마이닝을 매수했다.",
+      "quoteDate": "2026-12-29",
+      "source": "TIKR.com (기사 제목 기반 AI 요약)",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQcFlOR1lueXhUSUhnVlJLSF9wak5Hek85MmRLVGxTTTdnSUVteHFCRXlBZ0t0cW53bjg5VGk5c3NJWVZkbmpRcnpVLXBJeXNpQ0FJbjdXcFJBRnAxMkh4bGRCWWVyRXloNnd6ZzdXemx1SmN0c1liVC05ZjJTNG5ERWtHekZkTDFMRDBrRGwwVHlyWGRfN203dC1nYzVBTTNuTEtxUGdwSnUzcnVUeVdaQTV5Y0RaVUFwT2ctUk1fb0JkV21Ha1Y1bw?oc=5",
       "keywords": [
-        "Stanley Druckenmiller",
-        "포트폴리오",
-        "성장주"
+        "스탠리 드럭켄밀러",
+        "배릭 마이닝",
+        "매수"
       ],
       "previousQuote": {
-        "text": "스탠리 드럭켄밀러는 2026년 AI 주식이 하락하기 전에 AMD와 알파벳을 전량 매도하고 자신은 참여하지 않겠다고 말했다.",
-        "date": "2026-12-26",
-        "source": "24/7 Wall St. (기사 제목 기반 AI 요약)"
+        "text": "스탠리 드럭켄밀러는 단지 돈을 잃지 않으려고 노력하고 있을 뿐이라고 말했으나, 그의 포트폴리오 중 29%는 한 성장주에 담겨 있다.",
+        "date": "2026-12-27",
+        "source": "The Motley Fool (기사 제목 기반 AI 요약)"
       },
       "fetchStatus": "ok",
       "lastSuccess": "2026-12-30"
