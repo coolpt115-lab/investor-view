@@ -1,6 +1,6 @@
 {
-  "lastUpdated": "2026-12-30 20:50 KST",
-  "lastChecked": "2026-12-30 20:50 KST",
+  "lastUpdated": "2026-12-31 05:10 KST",
+  "lastChecked": "2026-12-31 05:10 KST",
   "investors": [
     {
       "rank": 1,
@@ -11,23 +11,23 @@
       "strength": "유동성·금리·거시 전환",
       "stance": "unknown",
       "stanceLabel": "판단 보류",
-      "latestQuote": "스탠리 드럭켄밀러와 수십 개의 다른 대형 펀드가 인터넷 주식을 매수했다.",
-      "quoteDate": "2026-12-30",
-      "source": "Yahoo Finance (기사 제목 기반 AI 요약)",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOXzJ6RTI1VV8xT19CdTY0S3I1QVdPdGRhZHhseTlWRWNUUng2M0gyME1ydkl6cTVHY21oRmVWTDZFX0FWblpzZUk2V1Y3TXZ5VXZvajNIeU1FRjdySjBXYVA0OS16QktrcmtfSW41Z3FBS0NUTF8tU2kxR3JWd0VKbjhFNkJhaFcxdnFVS2piMnpac0ptc2p2NHIycjQ2XzE2YTBkQUZn?oc=5",
+      "latestQuote": "억만장자 투자자 스탠리 드럭켄밀러가 자신의 펀드에서 알파벳 포지션을 정리하고 비디오게임계의 쇼피파이처럼 자리매김하고 있는 주식에 대거 투자했다.",
+      "quoteDate": "2026-12-31",
+      "source": "Nasdaq (기사 제목 기반 AI 요약)",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOeGd6Q2RRM2dTancxUUxaN1FNVjI1WENXVl9qSVpIOEVEamJTZEMwVGhWRlFKQ0ZfSmZ0SG5KNWs1SExnZXZxSkZscERyZG12elpURElVT0RXaFlPUHlSalBoVnU3WXNCTHl5RmdOekUzYkxkWTZlSlFrVEIxTWRJcTNNVEJ2UEhrM0lrRXBlZmR1UjV0NVNuRk9UaVN6LUpEdnJmU0pxclUxb3poQ2c2eFRsN1FGdGNH?oc=5",
       "keywords": [
         "스탠리 드럭켄밀러",
-        "인터넷 주식",
-        "네비우스",
-        "매수"
+        "알파벳",
+        "포지션 정리",
+        "비디오게임"
       ],
       "previousQuote": {
-        "text": "스탠리 드럭켄밀러와 3개의 다른 대형 펀드가 고점 대비 35% 하락한 배릭 마이닝을 매수했다.",
-        "date": "2026-12-29",
-        "source": "TIKR.com (기사 제목 기반 AI 요약)"
+        "text": "스탠리 드럭켄밀러와 수십 개의 다른 대형 펀드가 인터넷 주식을 매수했다.",
+        "date": "2026-12-30",
+        "source": "Yahoo Finance (기사 제목 기반 AI 요약)"
       },
       "fetchStatus": "ok",
-      "lastSuccess": "2026-12-30"
+      "lastSuccess": "2026-12-31"
     },
     {
       "rank": 2,
@@ -53,7 +53,7 @@
         "source": "www.tokenpost.com (기사 제목 기반 AI 요약)"
       },
       "fetchStatus": "ok",
-      "lastSuccess": "2026-12-30"
+      "lastSuccess": "2026-12-31"
     },
     {
       "rank": 3,
@@ -79,7 +79,7 @@
         "source": "24/7 Wall St. (기사 제목 기반 AI 요약)"
       },
       "fetchStatus": "ok",
-      "lastSuccess": "2026-12-30"
+      "lastSuccess": "2026-12-31"
     },
     {
       "rank": 4,
@@ -90,22 +90,22 @@
       "strength": "연준(Fed) 정책·바닥 포착",
       "stance": "unknown",
       "stanceLabel": "판단 보류",
-      "latestQuote": "데이비드 테퍼가 전력 대기업 2곳의 지분을 축소하는 동시에 캘리포니아 유틸리티 한 곳의 주식 250만 주를 매수했다.",
-      "quoteDate": "2026-12-30",
-      "source": "The Globe and Mail (기사 제목 기반 AI 요약)",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiqgJBVV95cUxNOXVDN0M0VVItMlFzOUttZXRKMTNTMEdXa0pnTHFLdEQ4aFoyZ1JIcHdBZ1ZTdzdEaW9XWWJZSUNYSFhmMVRDMzJfOS1rdW05SWhkRVloSjhIeEpCS2NsT3hEdXpxcEZYaHRvRlhEeXRWV01YTjAyd05zZzRuMDFVUTBIUXl6QW9YaXZoOVJyc2E5OS1Feno5dW5GemNpd1FGUTdFVGduT0ExUE1RaGdWaThqWDJLdElRZU9UZ0NpLWhsRFNhUk5BVjRsZS0tYThHbzB3TkIxS015MnJYeF94bzhweUIwV1NOZjN6TElockRYaHREX09jY2MzMHB6anZmbmw0WTFGeEJzclJvaWNsZG5NSDBrMXBOM3hZN2FNYlljVFo2ZUF4ZU53?oc=5",
+      "latestQuote": "테퍼가 아메리칸 항공(AAL) 주식 360만 주를 매도하여 지분을 48% 축소했다.",
+      "quoteDate": "2026-12-31",
+      "source": "FourWeekMBA (기사 제목 기반 AI 요약)",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPWDc5TEFMQjVUZkFvYUZuSjBOS3Q4c1pHS19Ed3hIakhXUm12TW8xd1hFOHM0RjNmNGh0UEp6Q3FzbktLaFNLS1lUUWxpZXAwYUVTWTlnR08xLXNmRndQTnlUVlBwTzU5Z2hmTzVFSW83YXo1TEN6ZE1FY1FxYl9VSFFxaU1jbzQ4RjNpQTVfUTZvdDRlWWc?oc=5",
       "keywords": [
         "데이비드 테퍼",
-        "캘리포니아 유틸리티",
-        "지분 매수"
+        "아메리칸 항공",
+        "지분 축소"
       ],
       "previousQuote": {
-        "text": "SPCX 주식이 엔비디아의 최대 보유 종목으로서 인텔을 제친 가운데, 드럭켄밀러가 매수하고 테퍼는 지분을 1,600% 이상 늘렸다.",
-        "date": "2026-12-26",
-        "source": "Stocktwits (기사 제목 기반 AI 요약)"
+        "text": "데이비드 테퍼가 전력 대기업 2곳의 지분을 축소하는 동시에 캘리포니아 유틸리티 한 곳의 주식 250만 주를 매수했다.",
+        "date": "2026-12-30",
+        "source": "The Globe and Mail (기사 제목 기반 AI 요약)"
       },
       "fetchStatus": "ok",
-      "lastSuccess": "2026-12-30"
+      "lastSuccess": "2026-12-31"
     },
     {
       "rank": 5,
@@ -127,7 +127,7 @@
       ],
       "previousQuote": null,
       "fetchStatus": "ok",
-      "lastSuccess": "2026-12-30"
+      "lastSuccess": "2026-12-31"
     }
   ]
 }
