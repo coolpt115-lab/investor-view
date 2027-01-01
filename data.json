@@ -1,6 +1,6 @@
 {
-  "lastUpdated": "2026-12-31 05:10 KST",
-  "lastChecked": "2027-01-01 19:50 KST",
+  "lastUpdated": "2027-01-01 21:44 KST",
+  "lastChecked": "2027-01-01 21:44 KST",
   "investors": [
     {
       "rank": 1,
@@ -9,22 +9,22 @@
       "nameEn": "Stanley Druckenmiller",
       "firm": "Duquesne Family Office",
       "strength": "유동성·금리·거시 전환",
-      "stance": "unknown",
-      "stanceLabel": "판단 보류",
-      "latestQuote": "억만장자 투자자 스탠리 드럭켄밀러가 자신의 펀드에서 알파벳 포지션을 정리하고 비디오게임계의 쇼피파이처럼 자리매김하고 있는 주식에 대거 투자했다.",
-      "quoteDate": "2026-12-31",
-      "source": "Nasdaq (기사 제목 기반 AI 요약)",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOeGd6Q2RRM2dTancxUUxaN1FNVjI1WENXVl9qSVpIOEVEamJTZEMwVGhWRlFKQ0ZfSmZ0SG5KNWs1SExnZXZxSkZscERyZG12elpURElVT0RXaFlPUHlSalBoVnU3WXNCTHl5RmdOekUzYkxkWTZlSlFrVEIxTWRJcTNNVEJ2UEhrM0lrRXBlZmR1UjV0NVNuRk9UaVN6LUpEdnJmU0pxclUxb3poQ2c2eFRsN1FGdGNH?oc=5",
+      "stance": "bearish",
+      "stanceLabel": "약세·경고",
+      "latestQuote": "조지 소로스와 다른 6개 대형 펀드가 지난 분기 아이렌(IREN)을 매수한 반면, 스탠리 드럭켄밀러와 다른 9개 펀드는 매도했다.",
+      "quoteDate": "2027-01-01",
+      "source": "TIKR.com (기사 제목 기반 AI 요약)",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxNWHRUdFVzeGNnMnkwaTRFNmRsSFd5VjZBbTVpSUl0Z2tfZlplbDBYUHFrUHNHQWJRRU1VSjVZR3VTR0dRbllIWlpqcTFTQ0pGR1BpaGFVajBwYjZrXy1OVzdlQVlSM3hDaGNfTm5xcWtmYkJWV3FObXg5VVEyTXlwTERKZXhfWU5XRGNEbTNaMkFrT2R1RUVfODBOOXg2T1dpZUlTT1JicGRDZFRiZHpHTS1hSFY5R0NRTExDdFc3T2UxZzZWZW5hOUkzN1RvSnU0NW1zU092UEtiWHFldVNHT08yaw?oc=5",
       "keywords": [
-        "스탠리 드럭켄밀러",
-        "알파벳",
-        "포지션 정리",
-        "비디오게임"
+        "드럭켄밀러",
+        "조지 소로스",
+        "IREN",
+        "매도"
       ],
       "previousQuote": {
-        "text": "스탠리 드럭켄밀러와 수십 개의 다른 대형 펀드가 인터넷 주식을 매수했다.",
-        "date": "2026-12-30",
-        "source": "Yahoo Finance (기사 제목 기반 AI 요약)"
+        "text": "억만장자 투자자 스탠리 드럭켄밀러가 자신의 펀드에서 알파벳 포지션을 정리하고 비디오게임계의 쇼피파이처럼 자리매김하고 있는 주식에 대거 투자했다.",
+        "date": "2026-12-31",
+        "source": "Nasdaq (기사 제목 기반 AI 요약)"
       },
       "fetchStatus": "ok",
       "lastSuccess": "2027-01-01"
