@@ -1,6 +1,6 @@
 {
-  "lastUpdated": "2027-01-02 01:51 KST",
-  "lastChecked": "2027-01-02 07:49 KST",
+  "lastUpdated": "2027-01-02 19:50 KST",
+  "lastChecked": "2027-01-02 19:50 KST",
   "investors": [
     {
       "rank": 1,
@@ -25,7 +25,7 @@
         "date": "2027-01-01",
         "source": "TIKR.com (기사 제목 기반 AI 요약)"
       },
-      "fetchStatus": "failed",
+      "fetchStatus": "ok",
       "lastSuccess": "2027-01-02"
     },
     {
@@ -51,7 +51,7 @@
         "date": "2026-12-07",
         "source": "www.tokenpost.com (기사 제목 기반 AI 요약)"
       },
-      "fetchStatus": "failed",
+      "fetchStatus": "ok",
       "lastSuccess": "2027-01-02"
     },
     {
@@ -77,7 +77,7 @@
         "date": "2026-12-05",
         "source": "24/7 Wall St. (기사 제목 기반 AI 요약)"
       },
-      "fetchStatus": "failed",
+      "fetchStatus": "ok",
       "lastSuccess": "2027-01-02"
     },
     {
@@ -89,21 +89,21 @@
       "strength": "연준(Fed) 정책·바닥 포착",
       "stance": "unknown",
       "stanceLabel": "판단 보류",
-      "latestQuote": "테퍼가 아메리칸 항공(AAL) 주식 360만 주를 매도하여 지분을 48% 축소했다.",
-      "quoteDate": "2026-12-31",
-      "source": "FourWeekMBA (기사 제목 기반 AI 요약)",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPWDc5TEFMQjVUZkFvYUZuSjBOS3Q4c1pHS19Ed3hIakhXUm12TW8xd1hFOHM0RjNmNGh0UEp6Q3FzbktLaFNLS1lUUWxpZXAwYUVTWTlnR08xLXNmRndQTnlUVlBwTzU5Z2hmTzVFSW83YXo1TEN6ZE1FY1FxYl9VSFFxaU1jbzQ4RjNpQTVfUTZvdDRlWWc?oc=5",
+      "latestQuote": "데이비드 테퍼가 SPCX 지분을 1,600% 이상 늘렸으며 스탠리 드럭켄밀러도 해당 주식을 매수했다.",
+      "quoteDate": "2027-01-01",
+      "source": "Stocktwits (기사 제목 기반 AI 요약)",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxQSlktdUdSOFJ2VHRhYWYxQjNpUGdEZXltLXpFeEpRcEFLTl85enBJcjBVUWRTdi16d0JDSVQxOWtMcTQzRkszRVBZWVZQRkdFR2RVQTA0amRPdTluVktKSE15TnZKWlVXUXl6ekNqcklwRmlGRkplSzVnTmE2RFE5dmt2VDFuY250TG9KN3lPWDJxa0dSbEEzZlRZMzdpOWZ3ZjUyNjNMZUFvY2x5ZzNmNm9wQnBLZEVtd2dwUlhEWFlPTGgzaDZQbGZSWGhhWEpUZEhNTEc1ZDlxNUhaamJWV3pxaUZ4OGc?oc=5",
       "keywords": [
-        "데이비드 테퍼",
-        "아메리칸 항공",
-        "지분 축소"
+        "SPCX",
+        "지분 확대",
+        "드럭켄밀러"
       ],
       "previousQuote": {
-        "text": "데이비드 테퍼가 전력 대기업 2곳의 지분을 축소하는 동시에 캘리포니아 유틸리티 한 곳의 주식 250만 주를 매수했다.",
-        "date": "2026-12-30",
-        "source": "The Globe and Mail (기사 제목 기반 AI 요약)"
+        "text": "테퍼가 아메리칸 항공(AAL) 주식 360만 주를 매도하여 지분을 48% 축소했다.",
+        "date": "2026-12-31",
+        "source": "FourWeekMBA (기사 제목 기반 AI 요약)"
       },
-      "fetchStatus": "failed",
+      "fetchStatus": "ok",
       "lastSuccess": "2027-01-02"
     },
     {
@@ -125,7 +125,7 @@
         "현금"
       ],
       "previousQuote": null,
-      "fetchStatus": "failed",
+      "fetchStatus": "ok",
       "lastSuccess": "2027-01-02"
     }
   ]
